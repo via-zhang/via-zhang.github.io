@@ -1,4 +1,3 @@
-import { Picture } from "@/components/Picture";
 import { Section } from "@/components/ui";
 import { projects, skills } from "@/content";
 import { skillCategories } from "@/content/schema";
@@ -15,7 +14,6 @@ const skillItems = skills.map((skill): SkillItem => {
     name: skill.name,
     summary: skill.summary,
     categories: skill.categories,
-    icon: <Picture media={skill.icon} alt="" sizes="1rem" className="size-4" />,
     projects: used.map(({ name, url }) => ({ name, url })),
   };
 });

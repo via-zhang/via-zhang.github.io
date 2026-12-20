@@ -167,7 +167,6 @@ export const skillSchema = z.object({
   name: z.string(),
   categories: z.array(z.enum(skillCategories)).min(1),
   summary: z.string(),
-  icon: mediaKeySchema,
 });
 
 // Education

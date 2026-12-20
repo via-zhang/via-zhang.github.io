@@ -1,14 +1,13 @@
 "use client";
 
 import { TabLink } from "@/components/ui";
-import { type ReactNode, useState } from "react";
+import { useState } from "react";
 
 export type SkillItem = {
   id: string;
   name: string;
   summary: string;
   categories: string[];
-  icon: ReactNode;
   projects: { name: string; url: string }[];
 };
 
@@ -45,9 +44,8 @@ export function SkillExplorer({
                       aria-pressed={skill.id === selected.id}
                       aria-controls="skill-details"
                       onClick={() => setSelectedId(skill.id)}
-                      className="inline-flex items-center gap-2 rounded-full border border-line px-3 py-1.5 text-left text-sm font-medium transition-colors hover:border-ink aria-pressed:border-navy aria-pressed:bg-navy aria-pressed:text-on-navy"
+                      className="rounded-full border border-line px-3 py-1.5 text-left text-sm font-medium transition-colors hover:border-ink aria-pressed:border-navy aria-pressed:bg-navy aria-pressed:text-on-navy"
                     >
-                      {skill.icon}
                       {skill.name}
                     </button>
                   </li>
