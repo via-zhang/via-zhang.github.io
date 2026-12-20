@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ComponentProps, ReactNode } from "react";
+import { splitLinks } from "@/lib/inlineLinks";
 
 type SectionProps = {
   id: string;
@@ -117,6 +118,23 @@ export function TagList({ items, label }: { items: string[]; label: string }) {
 // Whether a link leaves this site
 export function isExternal(href: string) {
   return /^https?:\/\//.test(href);
+}
+
+// Text whose [text](url) parts become links that open in a new tab
+export function LinkedText({ text }: { text: string }) {
+  return splitLinks(text).map((part, index) =>
+    part.url ? (
+      <TabLink
+        key={index}
+        href={part.url}
+        className="font-medium text-ink underline underline-offset-2"
+      >
+        {part.text}
+      </TabLink>
+    ) : (
+      part.text
+    ),
+  );
 }
 
 // Link that opens in a new tab, so visitors keep their place on this site

@@ -59,7 +59,7 @@ function ExperienceEntry({ experience }: { experience: Experience }) {
       </div>
 
       <div className="space-y-4">
-        <ul className="list-disc space-y-2 pl-5 marker:text-line">
+        <ul className="list-disc space-y-2 pl-5 marker:text-ink-muted">
           {experience.bullets.map((bullet) => (
             <li key={bullet}>{bullet}</li>
           ))}

@@ -1,4 +1,4 @@
-import { Section, TabLink } from "@/components/ui";
+import { LinkedText, Section, TabLink } from "@/components/ui";
 import { education } from "@/content";
 import { formatDate } from "@/lib/format";
 import { homeSection } from "@/lib/navigation";
@@ -50,7 +50,7 @@ export function EducationSection() {
               </div>
 
               {entry.activities.length > 0 && (
-                <ul className="list-disc space-y-2 pl-5 marker:text-line">
+                <ul className="list-disc space-y-2 pl-5 marker:text-ink-muted">
                   {entry.activities.map((activity) => (
                     <li key={activity}>{activity}</li>
                   ))}
@@ -76,10 +76,13 @@ export function EducationSection() {
                   </summary>
                   <dl className="grid gap-x-8 gap-y-4 border-t border-line px-5 py-4 sm:grid-cols-2">
                     {entry.courses.map((course) => (
-                      <div key={course.name}>
-                        <dt className="font-semibold">{course.name}</dt>
+                      <div key={course.code + course.name}>
+                        <dt>
+                          <span className="block label">{course.code}</span>
+                          <span className="font-semibold">{course.name}</span>
+                        </dt>
                         <dd className="text-sm text-ink-muted">
-                          {course.description}
+                          <LinkedText text={course.description} />
                         </dd>
                       </div>
                     ))}

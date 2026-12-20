@@ -142,11 +142,11 @@ export const experiences = parseList(experienceSchema, [
         "Research lab (led by Dr. Nicolas Gauthier) applying AI to the study of biodiversity and cultural history.",
     },
     location: "University of Florida",
-    roles: [{ title: "Informatics Intern", start: "2024-01" }],
+    roles: [{ title: "Research Intern", start: "2024-01" }],
     bullets: [
+      "Led creation of 2D/3D web map of U.S. Gulf Coast sea levels from 26,000 years ago to 2150, combining tide-gauge records, IPCC AR6 projections, and ice-age reconstructions.",
       "Fine-tuned open-source object detection models in Python to identify archaeological sites in aerial photographs and LiDAR-derived digital elevation models.",
       "Tested k-means clustering and random forest classification in R to classify islands in Sentinel-2 satellite imagery.",
-      "Prepared training images for machine learning using ArcGIS Pro, Python, and Roboflow.",
     ],
     categories: ["GIS", "Research", "Coding"],
     tags: ["Research", "ArcGIS Suite", "Python", "High-Performance Computing"],
@@ -167,7 +167,7 @@ export const experiences = parseList(experienceSchema, [
       { title: "Volunteer", start: "2023-12", end: "2024-12" },
     ],
     bullets: [
-      "Developing features for CivicSCape, a full-stack educational platform for place-based learning.",
+      "Developed features for CivicSCape, a full-stack educational platform for place-based learning.",
       "Curated an open-source geospatial data hub with ArcGIS, making environmental data more accessible for education.",
       "Helped write grant applications, bringing in $10K+ to support educational programs.",
       "Planned curriculum and coordinated Data Storytelling for Environmental Action, 3-week program for 50+ young professionals teaching GIS and data analysis.",

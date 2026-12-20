@@ -183,7 +183,14 @@ export const educationSchema = z.object({
   minor: z.string().optional(),
   activities: z.array(z.string()).default([]),
   courses: z
-    .array(z.object({ name: z.string(), description: z.string() }))
+    .array(
+      z.object({
+        code: z.string(),
+        name: z.string(),
+        // Links are written as [text](url)
+        description: z.string(),
+      }),
+    )
     .default([]),
 });
 

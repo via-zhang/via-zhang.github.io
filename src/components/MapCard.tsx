@@ -1,8 +1,7 @@
 import { MapViews } from "@/components/MapViews";
 import { Media } from "@/components/Media";
-import { splitLinks } from "@/lib/inlineLinks";
 import type { MapEntry } from "@/content/schema";
-import { TagList, isExternal, TabLink } from "./ui";
+import { LinkedText, TagList, isExternal, TabLink } from "./ui";
 
 // A map with its description; the detailed version adds tools and a link
 export function MapCard({
@@ -45,19 +44,7 @@ export function MapCard({
           {map.title}
         </Heading>
         <p className="text-ink-muted">
-          {splitLinks(map.description).map((part, index) =>
-            part.url ? (
-              <TabLink
-                key={index}
-                href={part.url}
-                className="font-medium text-ink underline underline-offset-2"
-              >
-                {part.text}
-              </TabLink>
-            ) : (
-              part.text
-            ),
-          )}
+          <LinkedText text={map.description} />
         </p>
         {detailed && (
           <>

@@ -428,15 +428,6 @@ export const accomplishments = parseList(accomplishmentSchema, [
 
   // Trainings
   {
-    id: "young-voices-of-science",
-    category: "Trainings",
-    title: "Young Voices of Science",
-    organization: "Hubbard Brook Research Foundation",
-    year: 2025,
-    description:
-      "Received training in science communication and research outreach.",
-  },
-  {
     id: "data-biodiversity",
     category: "Trainings",
     title: "Using Spatial Data for Biodiversity",
@@ -445,6 +436,15 @@ export const accomplishments = parseList(accomplishmentSchema, [
     year: 2026,
     description:
       "Took micro-course on biodiversity-based applications of remote sensing and spatial data analysis.",
+  },
+  {
+    id: "young-voices-of-science",
+    category: "Trainings",
+    title: "Young Voices of Science",
+    organization: "Hubbard Brook Research Foundation",
+    year: 2025,
+    description:
+      "Received training in science communication and research outreach.",
   },
 
   // Certificates
