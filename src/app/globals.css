@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+/*
+  Design tokens
+
+  Colors come from the maps: river navy and blue (Apalachicola), magenta (Escambia),
+  teal (logo and Vibrance of Miami), and amber (sea surface temperature).
+  Each token holds a light and a dark value; light-dark() picks one from the
+  color-scheme, which follows the system setting unless the theme toggle sets data-theme.
+  Text colors meet WCAG AA contrast (4.5:1) on both paper and surface.
+*/
+:root {
+  color-scheme: light dark;
+
+  --paper: light-dark(#ffffff, #0a1524);
+  --surface: light-dark(#f4f6f9, #111f35);
+  --ink: light-dark(#0e1d33, #e9eef5);
+  --ink-muted: light-dark(#4b5a6e, #a5b3c6);
+  --line: light-dark(#d9dee6, #24364f);
+  --navy: light-dark(#13294b, #c9d8ee);
+  --on-navy: light-dark(#ffffff, #0a1524);
+  --blue: light-dark(#1a4f96, #8db8f2);
+  --teal: light-dark(#136a61, #5cc6b6);
+  --plum: light-dark(#8c2a73, #e08cc8);
+  --amber: light-dark(#9a5408, #f0b25a);
+  --focus: light-dark(#1a4f96, #f0b25a);
+  /* Faint grid lines in the background, like a map graticule */
+  --graticule: light-dark(rgb(19 41 75 / 0.06), rgb(201 216 238 / 0.05));
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+/* dark: applies with the dark theme, whether chosen with the toggle or by the system */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(
+      :root:not([data-theme="light"]),
+      :root:not([data-theme="light"]) *
+    ) {
+      @slot;
+    }
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-navy: var(--navy);
+  --color-on-navy: var(--on-navy);
+  --color-blue: var(--blue);
+  --color-teal: var(--teal);
+  --color-plum: var(--plum);
+  --color-amber: var(--amber);
+  --color-focus: var(--focus);
+
+  --font-serif: var(--font-newsreader), ui-serif, Georgia, serif;
+  --font-sans: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+@theme {
+  /* Spacing and shape shared across components */
+  --radius-card: 0.75rem;
+  --container-page: 76rem;
+  --header-height: 4rem;
+
+  /* Motion */
+  --duration-reveal: 250ms;
+  --animate-blink: blink 1s step-end infinite;
+
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+
+  /* A ring that holds while the page scrolls to an item, then fades */
+  --animate-highlight: highlight 3.5s ease-in;
+
+  @keyframes highlight {
+    0%,
+    70% {
+      box-shadow: 0 0 0 4px var(--focus);
+    }
+    100% {
+      box-shadow: 0 0 0 4px transparent;
+    }
+  }
+}
+
+@layer base {
+  html {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-text-size-adjust: 100%;
+    /* Anchor links stop below the sticky header */
+    scroll-padding-top: var(--header-height);
+
+    @media (prefers-reduced-motion: no-preference) {
+      scroll-behavior: smooth;
+    }
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background: var(--amber);
+    color: var(--paper);
+  }
+}
+
+/* Small uppercase label, like a map legend */
+@utility label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+@utility graticule {
+  background-image:
+    linear-gradient(var(--graticule) 1px, transparent 1px),
+    linear-gradient(90deg, var(--graticule) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+}

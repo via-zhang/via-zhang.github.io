@@ -1,0 +1,106 @@
+import Link from "next/link";
+import type { ComponentProps, ReactNode } from "react";
+
+type SectionProps = {
+  id: string;
+  title: string;
+  // Small label above the title
+  eyebrow?: string;
+  intro?: ReactNode;
+  // Link to the full page, shown beside the title
+  more?: { label: string; href: string };
+  children: ReactNode;
+};
+
+// A home page section: anchor, heading and content within the page width
+export function Section({
+  id,
+  title,
+  eyebrow,
+  intro,
+  more,
+  children,
+}: SectionProps) {
+  return (
+    <section
+      id={id}
+      aria-labelledby={`${id}-title`}
+      className="border-b border-line py-16 sm:py-20"
+    >
+      <div className="mx-auto max-w-(--container-page) px-4 sm:px-6">
+        <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+          <div className="max-w-2xl">
+            {eyebrow && <p className="mb-2 label">{eyebrow}</p>}
+            <h2
+              id={`${id}-title`}
+              className="text-3xl font-semibold tracking-tight sm:text-4xl"
+            >
+              {title}
+            </h2>
+            {intro && <div className="mt-3 text-ink-muted">{intro}</div>}
+          </div>
+          {more && <MoreLink href={more.href}>{more.label}</MoreLink>}
+        </div>
+        {children}
+      </div>
+    </section>
+  );
+}
+
+export function MoreLink({
+  href,
+  children,
+}: {
+  href: string;
+  children: ReactNode;
+}) {
+  return (
+    <TabLink
+      href={href}
+      className="inline-flex items-center gap-1.5 rounded-full border border-line px-4 py-1.5 text-sm font-semibold transition-colors hover:border-ink"
+    >
+      {children}
+      <span aria-hidden="true">→</span>
+    </TabLink>
+  );
+}
+
+// A small rounded label for tags and tools
+export function Tag({ children }: { children: ReactNode }) {
+  return (
+    <span className="inline-block rounded-full bg-surface px-2.5 py-0.5 text-xs font-medium text-ink-muted ring-1 ring-line">
+      {children}
+    </span>
+  );
+}
+
+export function TagList({ items, label }: { items: string[]; label: string }) {
+  if (items.length === 0) return null;
+  return (
+    <ul aria-label={label} className="flex flex-wrap gap-1.5">
+      {items.map((item) => (
+        <li key={item}>
+          <Tag>{item}</Tag>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+// Whether a link leaves this site
+export function isExternal(href: string) {
+  return /^https?:\/\//.test(href);
+}
+
+// Link that opens in a new tab, so visitors keep their place on this site
+export function TabLink({
+  children,
+  ...props
+}: Omit<ComponentProps<typeof Link>, "target">) {
+  return (
+    <Link {...props} target="_blank">
+      {children}
+      <span className="sr-only"> (opens in a new tab)</span>
+    </Link>
+  );
+}

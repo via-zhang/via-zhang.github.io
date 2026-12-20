@@ -1,0 +1,260 @@
+import { experienceSchema, parseList } from "./schema";
+
+// Display order on the site: entries show in the order listed here
+export const experiences = parseList(experienceSchema, [
+  {
+    id: "skytruth",
+    organization: {
+      name: "SkyTruth",
+      url: "https://skytruth.org",
+      description:
+        "Conservation technology nonprofit applying AI and remote sensing for environmental monitoring.",
+    },
+    location: "Remote",
+    roles: [
+      { title: "Software Engineer", start: "2026-09" },
+      { title: "Geospatial Intern", start: "2025-09", end: "2026-08" },
+    ],
+    bullets: [
+      "Updated cloud data pipelines to efficiently process marine habitat data with monthly updates in 30×30 Conservation Builder, an interactive map for evaluating potential protected areas.",
+      "Configured features in 30×30 Conservation Builder to be accurately read by screen readers on multiple browsers.",
+      "Sped up data loading by 8x (land) and 13x (ocean) and implemented monthly updates through cloud workflows using Python, Google Cloud, and GitHub for faster responsiveness in 30×30 Conservation Builder, an interactive map for evaluating potential protected areas.",
+      "Identified 35,000+ areas of significant elevation change after mountaintop mining in Central Appalachia through geospatial analysis with Google Earth Engine, released for public access via an API and interactive web app.",
+      "Verified 300+ sources of marine oil pollution to be displayed in Cerulean, an open-source platform that uses machine learning and satellite imagery to reveal oil pollution.",
+    ],
+    categories: ["GIS", "Coding"],
+    tags: ["Python", "QGIS", "Google Cloud", "Docker", "SQL", "Git/GitHub"],
+    link: {
+      label: "30×30 Conservation Builder",
+      url: "https://30x30.skytruth.org/conservation-builder",
+    },
+  },
+  {
+    id: "world-wildlife-fund",
+    organization: {
+      name: "World Wildlife Fund",
+      url: "https://www.worldwildlife.org/",
+      description:
+        "Global Science Team, Data & Technology. Global conservation nonprofit dedicated to protecting wildlife and natural resources.",
+    },
+    roles: [{ title: "Enterprise Geospatial Intern", start: "2026-03" }],
+    bullets: [
+      "Created interactive maps displaying key priority areas for conservation by developing pipeline to process and combine datasets about conservation values, threats, and mitigation actions using Python and ArcGIS Pro.",
+      "Supported data documentation and recorded tutorial videos for Conservation Navigator, a platform displaying curated social and environmental datasets.",
+      "Organized a data catalog to increase access to conservation datasets for download.",
+      "Developed interactive Power BI dashboard showing internal geospatial software use over time, showcased on staff-wide website.",
+      "Helped plan and host annual summit with 100+ attendees to share geospatial projects and milestones.",
+    ],
+    categories: ["GIS"],
+    tags: ["GIS", "Microsoft Suite"],
+  },
+  {
+    id: "geodi-lab",
+    organization: {
+      name: "Geospatial Digital Informatics (GeoDI) Lab",
+      url: "https://geodi.geog.ufl.edu",
+      description:
+        "Research lab (led by Dr. Di Yang) studying human-environment interactions with remote sensing, geospatial AI, and citizen science.",
+    },
+    location: "University of Florida",
+    roles: [{ title: "Undergraduate Research Assistant", start: "2024-10" }],
+    bullets: [
+      "Led the development of a geospatial AI and participatory science digital curriculum as co-investigator of a grant, presented to 2,000+ students and teachers in Guatemala to support local environmental data collection.",
+      "Created tutorials explaining how to analyze citizen science data with Python and Google Earth Engine, designed to raise awareness and encourage more participation in open-source data collection for NASA GLOBE.",
+      "Leading project to predict tree mortality using machine learning and computer vision based on satellite embeddings and field survey data.",
+      "Managing GitHub organization, project website, and lab website.",
+      "Helped update two websites and edit course recordings to ensure accessibility and meet ADA compliance.",
+    ],
+    categories: ["GIS", "Research"],
+    tags: [
+      "Research",
+      "Python",
+      "Google Earth Engine",
+      "High-Performance Computing",
+      "Grant Writing",
+    ],
+    reflections: ["tree-ai"],
+  },
+  {
+    id: "team-rubicon",
+    organization: {
+      name: "Team Rubicon",
+      url: "https://teamrubiconusa.org/",
+      description: "Nonprofit leading international disaster response efforts.",
+    },
+    location: "Remote",
+    roles: [{ title: "GIS Volunteer", start: "2025-10" }],
+    bullets: [
+      "Created interactive dashboard showing cellular coverage in Alaska for Typhoon Halong response planning.",
+      "Documented flooded roads and fallen trees after Hurricane Melissa to support on-the-ground planning.",
+    ],
+    categories: ["GIS"],
+    tags: ["ArcGIS Suite"],
+    link: {
+      label: "Team Rubicon GIS Hub",
+      url: "https://geo-teamrubiconusa.hub.arcgis.com/pages/tr-solutions~b98c384a3260441693eac4005adabcb9",
+    },
+    reflections: ["team-rubicon"],
+  },
+  {
+    id: "geoplan-center",
+    organization: {
+      name: "Geo-Facilities Planning and Information Research (GeoPlan) Center",
+      url: "https://www.geoplan.ufl.edu",
+      description:
+        "The GeoPlan Center provides geospatial data, training, and education to support land use, transportation, and environmental planning in Florida.",
+    },
+    location: "University of Florida",
+    roles: [{ title: "Student Assistant", start: "2025-05" }],
+    bullets: [
+      "Cleaning and standardizing data to be featured in the Florida Geographic Data Library, an online library of free geospatial data for Florida.",
+      "Reviewed flooding over 300+ bridges in ArcGIS Pro to support sea level rise mapping.",
+    ],
+    categories: ["GIS", "Coding"],
+    tags: ["ArcGIS Suite", "Python (ArcPy)", "Data Quality"],
+  },
+  {
+    id: "cdls",
+    organization: {
+      name: "Center for Developing Leadership in Science (CDLS), University of California, Los Angeles",
+      url: "https://www.ioes.ucla.edu/cdls",
+      description:
+        "CDLS grows leaders who solve environmental problems and create pathways to sustainability.",
+    },
+    roles: [{ title: "Early-Career Fellow", start: "2024-12" }],
+    bullets: [
+      "Helped plan panel discussion about climate resilience, Thriving Futures: Building Climate-Resilient, Equitable, and Economically Sustainable Futures.",
+      "Planned curriculum for GIS for Community Health, a program teaching community health promoters and recent graduates how to map issues impacting their communities using QGIS.",
+    ],
+    categories: ["GIS"],
+    tags: ["QGIS", "Teaching"],
+    link: {
+      label: "Fellow profile",
+      url: "https://www.ioes.ucla.edu/person/olivia-zhang",
+    },
+  },
+  {
+    id: "florida-museum",
+    organization: {
+      name: "AI for Human Ecology Lab, Florida Museum of Natural History",
+      url: "https://www.floridamuseum.ufl.edu",
+      description:
+        "Research lab (led by Dr. Nicolas Gauthier) applying AI to the study of biodiversity and cultural history.",
+    },
+    location: "University of Florida",
+    roles: [{ title: "Informatics Intern", start: "2024-01" }],
+    bullets: [
+      "Fine-tuned open-source object detection models in Python to identify archaeological sites in aerial photographs and LiDAR-derived digital elevation models.",
+      "Tested k-means clustering and random forest classification in R to classify islands in Sentinel-2 satellite imagery.",
+      "Prepared training images for machine learning using ArcGIS Pro, Python, and Roboflow.",
+    ],
+    categories: ["GIS", "Research", "Coding"],
+    tags: ["Research", "ArcGIS Suite", "Python", "High-Performance Computing"],
+    link: { label: "Lab website", url: "https://nick-gauthier.github.io" },
+    reflections: ["shell-mounds"],
+  },
+  {
+    id: "trubel",
+    organization: {
+      name: "trubel&co",
+      url: "https://www.trubel.co",
+      description:
+        "trubel&co is a nonprofit that hosts educational programs for youth about using data, design, and technology for social justice.",
+    },
+    location: "Remote",
+    roles: [
+      { title: "Geospatial Data Intern", start: "2024-12", end: "2026-04" },
+      { title: "Volunteer", start: "2023-12", end: "2024-12" },
+    ],
+    bullets: [
+      "Developing features for CivicSCape, a full-stack educational platform for place-based learning.",
+      "Curated an open-source geospatial data hub with ArcGIS, making environmental data more accessible for education.",
+      "Helped write grant applications, bringing in $10K+ to support educational programs.",
+      "Planned curriculum and coordinated Data Storytelling for Environmental Action, 3-week program for 50+ young professionals teaching GIS and data analysis.",
+      "Helped coordinate Mapping Justice: Gulf Coast, a summer program teaching high school students how to leverage GIS, data, and design to address environmental issues.",
+    ],
+    categories: ["GIS"],
+    tags: [
+      "ArcGIS Suite",
+      "TypeScript",
+      "Git/GitHub",
+      "SQL",
+      "Canva",
+      "Grant Writing",
+    ],
+    reflections: ["trubel-summer", "gulf-scholars"],
+  },
+  {
+    id: "dssd",
+    organization: {
+      name: "Data Science for Sustainable Development",
+      url: "https://gainesville.dssdglobal.org/",
+      description: "Students build tech projects for nonprofits.",
+    },
+    location: "University of Florida",
+    roles: [{ title: "Co-founder", start: "2024-08", end: "2026-05" }],
+    bullets: [
+      "Led leadership team of 6 and managed project teams of 20 students to create products for partner organizations.",
+      "Projects: dashboard visualizing energy savings metrics for Local Energy Alliance Program; data processing support to create accurate artificial reef database for Natrx and CCA Louisiana; student and teacher workshops.",
+    ],
+    categories: ["Coding"],
+    tags: ["Leadership", "Data Science"],
+    link: {
+      label: "Projects",
+      url: "https://gainesville.dssdglobal.org/projects",
+    },
+    reflections: ["s3-summit"],
+  },
+  {
+    id: "umbc-reu",
+    organization: {
+      name: "University of Maryland, Baltimore County",
+      url: "https://bigdatareu.umbc.edu",
+      description:
+        "NSF-funded Research Experience for Undergraduates program, Online Interdisciplinary Big Data Analytics in Science and Engineering.",
+    },
+    location: "Remote",
+    roles: [
+      { title: "Undergraduate Researcher", start: "2024-06", end: "2024-08" },
+    ],
+    bullets: [
+      "Developed workflow incorporating regression and clustering in Python to improve estimates of rainfall rate from weather radar data, improving accuracy and generating interpretable equations.",
+      "Organized code in UMBC's high-performance computing cluster.",
+      "Collaborated with multidisciplinary team to write research paper, published in 2024 IEEE International Conference on Big Data.",
+    ],
+    categories: ["Research", "Coding"],
+    tags: ["Python", "High-Performance Computing", "Writing"],
+    link: {
+      label: "Published paper",
+      url: "https://doi.org/10.1109/BigData62323.2024.10825069",
+    },
+  },
+  {
+    id: "fire-neural-network",
+    organization: {
+      name: "Fire Neural Network",
+      url: "https://fireneuralnetwork.com",
+      description:
+        "Fire Neural Network gives firefighters timely alerts about lightning strikes likely to cause wildfires, through a combination of AI, lightning detection, and geographic information systems (GIS).",
+    },
+    location: "Gainesville, Florida",
+    roles: [
+      {
+        title: "Geographic Information Systems (GIS) Analyst",
+        start: "2023-03",
+        end: "2026-12",
+      },
+      { title: "Intern", start: "2022-05", end: "2023-03" },
+    ],
+    bullets: [
+      "Built interactive dashboards with lightning and fire data in ArcGIS Online, used by stakeholders to identify dangerous lightning likely to ignite wildfires.",
+      "Created videos and user guides demonstrating each dashboard's features.",
+      "Created interactive story maps to document wildfires in Florida with satellite images in 2023 and 2024.",
+      "Managed data in ArcGIS Online and created template dashboards to streamline workflows; applied ArcPy programming to automate mapmaking of wildfires in ArcGIS Pro, increasing efficiency and uniformity of maps.",
+      "Developed workflow to load satellite imagery and segment burned areas from wildfires, speeding up processing times.",
+      "Analyzed 500+ satellite images to locate burned areas from lightning-caused wildfires, shared with stakeholders via dashboards.",
+    ],
+    categories: ["GIS", "Coding"],
+    tags: ["ArcGIS Suite", "Writing", "Video Editing", "Python", "Git/GitHub"],
+  },
+]);

@@ -1,4 +1,3 @@
 # Portfolio Website
 
-![The name Olivia Zhang spelled with Landsat images for each letter.](assets/images/author/Landsat_OZ.png)
-This is the GitHub repository for my personal website and portfolio, developed using Hugo with the Toha theme.
+The source for [via-zhang.github.io](https://via-zhang.github.io), my personal website and portfolio. It is a static [Next.js](https://nextjs.org) site deployed to GitHub Pages.
