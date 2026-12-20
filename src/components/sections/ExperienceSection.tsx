@@ -1,7 +1,13 @@
 import { FilteredList } from "@/components/FilteredList";
 import { InfoTip } from "@/components/InfoTip";
 import { ReflectionCard } from "@/components/ReflectionCard";
-import { Section, TagList, isExternal, TabLink } from "@/components/ui";
+import {
+  Section,
+  SectionHeading,
+  TagList,
+  isExternal,
+  TabLink,
+} from "@/components/ui";
 import { experiences, reflections } from "@/content";
 import { visibleCounts } from "@/content/display";
 import { type Experience, experienceCategories } from "@/content/schema";
@@ -94,8 +100,9 @@ function ExperienceEntry({ experience }: { experience: Experience }) {
 export function ExperienceSection() {
   const { id, label } = homeSection("experience");
   return (
-    <Section id={id} title={label}>
+    <Section id={id} title={label} headingInContent>
       <FilteredList
+        heading={<SectionHeading id={id} title={label} />}
         items={experiences.map((experience) => ({
           id: experience.id,
           tags: experience.categories,
@@ -142,7 +149,6 @@ export function ExperienceSection() {
               />,
             ]),
           )}
-          filterable={false}
           noun={["reflection", "reflections"]}
           limit={visibleCounts.reflections}
           layout="masonry"

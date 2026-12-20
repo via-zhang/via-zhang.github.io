@@ -11,8 +11,8 @@ type FilteredListProps = {
   // Entries rendered on the server, by id
   entries: Record<string, ReactNode>;
   tags?: readonly string[];
-  // Whether to show the search box and chips
-  filterable?: boolean;
+  // Section heading shown beside the search box; without one, the list has no search or chips
+  heading?: ReactNode;
   noun: [string, string];
   // How many entries show before "Show more"; all when left out
   limit?: number;
@@ -26,7 +26,7 @@ export function FilteredList({
   items,
   entries,
   tags,
-  filterable = true,
+  heading,
   noun,
   limit,
   layout = "list",
@@ -39,9 +39,10 @@ export function FilteredList({
 
   return (
     <>
-      {filterable && (
+      {heading && (
         <FilterBar
           filter={filter}
+          heading={heading}
           tags={tags}
           noun={noun}
           total={items.length}

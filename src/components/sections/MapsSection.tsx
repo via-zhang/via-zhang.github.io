@@ -21,7 +21,6 @@ export function MapsSection() {
             <MapCard key={map.slug} map={map} headingLevel={3} />,
           ]),
         )}
-        filterable={false}
         noun={["map", "maps"]}
         limit={visibleCounts.homeMaps}
         layout="masonry"

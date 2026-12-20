@@ -1,14 +1,13 @@
 import { Redirect, redirectMetadata } from "@/components/Redirect";
-import { maps } from "@/content";
-import { slugify } from "@/lib/format";
 
 export const metadata = redirectMetadata;
 export const dynamicParams = false;
 
-// The old site grouped maps into one page per theme
+// The old site had one page of maps per theme, at /notes/<theme>/
+const OLD_THEME_PAGES = ["environment", "demographic", "art"];
+
 export function generateStaticParams() {
-  const themes = new Set(maps.flatMap((map) => map.themes));
-  return [...themes].map((theme) => ({ theme: slugify(theme) }));
+  return OLD_THEME_PAGES.map((theme) => ({ theme }));
 }
 
 export default function NoteThemeRedirect() {

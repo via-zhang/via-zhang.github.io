@@ -38,7 +38,7 @@ export function buildSearchIndex(): SearchEntry[] {
       title: map.title,
       description: stripLinks(map.description),
       href: `/maps/#map-${map.slug}`,
-      text: [...map.themes, ...map.tools],
+      text: [...map.views.map((view) => view.label), ...map.tools],
     })),
     ...skills.map((skill) => ({
       type: "Skill",
@@ -70,7 +70,12 @@ export function buildSearchIndex(): SearchEntry[] {
       title: item.title,
       description: item.description ?? item.category,
       href: `/#accomplishment-${item.id}`,
-      text: [item.category, item.organization ?? ""],
+      text: [
+        item.category,
+        item.organization ?? "",
+        ...(item.authors ?? []),
+        ...item.keywords,
+      ],
     })),
   ];
 }

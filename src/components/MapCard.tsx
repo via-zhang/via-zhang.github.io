@@ -1,9 +1,10 @@
+import { MapViews } from "@/components/MapViews";
 import { Media } from "@/components/Media";
 import { splitLinks } from "@/lib/inlineLinks";
 import type { MapEntry } from "@/content/schema";
 import { TagList, isExternal, TabLink } from "./ui";
 
-// A map with its themes and description; the detailed version adds tools and a link
+// A map with its description; the detailed version adds tools and a link
 export function MapCard({
   map,
   detailed = false,
@@ -15,6 +16,17 @@ export function MapCard({
   headingLevel: 2 | 3;
 }) {
   const Heading = `h${headingLevel}` as const;
+  const images = map.views.map((view) => ({
+    label: view.label,
+    content: (
+      <Media
+        media={view.media}
+        alt={view.alt}
+        sizes="(min-width: 64rem) 24rem, (min-width: 40rem) 50vw, 100vw"
+        className="h-auto w-full"
+      />
+    ),
+  }));
   return (
     <article
       id={`map-${map.slug}`}
@@ -22,15 +34,13 @@ export function MapCard({
     >
       {/* The whole map shows, at its own shape */}
       <div className="border-b border-line bg-surface">
-        <Media
-          media={map.media}
-          alt={map.alt}
-          sizes="(min-width: 64rem) 24rem, (min-width: 40rem) 50vw, 100vw"
-          className="h-auto w-full"
-        />
+        {images.length > 1 ? (
+          <MapViews title={map.title} views={images} />
+        ) : (
+          images[0].content
+        )}
       </div>
       <div className="flex flex-1 flex-col gap-3 p-5">
-        <p className="label">{map.themes.join(" · ")}</p>
         <Heading className="text-xl leading-snug font-semibold">
           {map.title}
         </Heading>

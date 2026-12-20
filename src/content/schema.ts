@@ -70,6 +70,9 @@ export const accomplishmentCategories = [
   "Academic Awards",
   "Grants",
   "Research Awards",
+  "Publications",
+  "Research Presentations",
+  "Outreach Presentations",
   "Travel Awards",
   "Fellowships",
   "Trainings",
@@ -102,18 +105,34 @@ export const projectSchema = z.object({
 
 // Maps
 
-export const mapSchema = z.object({
-  slug: slugSchema,
-  title: z.string(),
-  themes: z.array(z.string()).min(1),
-  // An image, or an animation that plays as a looping video
+// One image of a map, or an animation that plays as a looping video
+const mapViewSchema = z.object({
+  label: z.string(),
   media: mediaKeySchema,
   alt: z.string(),
+});
+
+const mapFields = {
+  slug: slugSchema,
+  title: z.string(),
   // Links are written as [text](url)
   description: z.string(),
   tools: z.array(z.string()).default([]),
   link: linkSchema.optional(),
-});
+};
+
+// A map has one image, or linked views that the card switches between.
+// Either way, the parsed map lists its images as views.
+export const mapSchema = z
+  .union([
+    z.object({ ...mapFields, media: mediaKeySchema, alt: z.string() }),
+    z.object({ ...mapFields, views: z.array(mapViewSchema).min(2) }),
+  ])
+  .transform((map) => {
+    if ("views" in map) return map;
+    const { media, alt, ...fields } = map;
+    return { ...fields, views: [{ label: map.title, media, alt }] };
+  });
 
 // Experience
 
@@ -175,15 +194,24 @@ export const accomplishmentSchema = z.object({
   id: slugSchema,
   category: z.enum(accomplishmentCategories),
   title: z.string(),
+  // Authors in citation order, for publications and presentations
+  authors: z.array(z.string()).optional(),
   organization: z.string().optional(),
   location: z.string().optional(),
   year: z.number().int(),
+  month: z.number().int().min(1).max(12).optional(),
   // A later year for awards that span several years, or "present"
   endYear: z.union([z.number().int(), z.literal("present")]).optional(),
   // Amount in US dollars
   amount: z.number().positive().optional(),
+  // How it was presented, as in "Talk" or "Poster"
+  format: z.string().optional(),
+  // Page range of a publication, as in "pp. 2244–2253"
+  pages: z.string().optional(),
   link: z.url().optional(),
   description: z.string().optional(),
+  // Extra words that find this entry in search, such as abbreviations
+  keywords: z.array(z.string()).default([]),
 });
 
 // Reflections (frontmatter of each MDX file)
@@ -226,6 +254,8 @@ export const siteSchema = z.object({
   url: z.url(),
   author: z.object({
     name: z.string(),
+    // The author's name as written in author lists, shown in bold there
+    citationName: z.string(),
     // Roles typed out one after another in the hero
     roles: z.array(z.string()).min(1),
     // Shown in the hero
@@ -244,7 +274,7 @@ export const siteSchema = z.object({
 });
 
 export type Project = z.infer<typeof projectSchema>;
-export type MapEntry = z.infer<typeof mapSchema>;
+export type MapEntry = z.output<typeof mapSchema>;
 export type Experience = z.infer<typeof experienceSchema>;
 export type Skill = z.infer<typeof skillSchema>;
 export type Education = z.infer<typeof educationSchema>;

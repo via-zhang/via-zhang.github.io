@@ -2,11 +2,9 @@ import { mapSchema, parseList } from "./schema";
 
 // Map Gallery entries
 export const maps = parseList(mapSchema, [
-  // Environment
   {
     slug: "florida-rivers",
     title: "Florida Rivers",
-    themes: ["Environment"],
     media: "maps/fl_rem_cartographic",
     alt: "Relative elevation maps of three rivers in Florida",
     description:
@@ -14,27 +12,26 @@ export const maps = parseList(mapSchema, [
     tools: ["Python (RiverREM)", "ArcGIS Pro"],
   },
   {
-    slug: "hobet-mine-timelapse",
-    title: "Satellite Timelapse of Mining: Hobet Mine",
-    themes: ["Environment"],
-    media: "maps/hobet_1985_2025_overlay",
-    alt: "Timelapse of satellite images of a mined site, showing more land being mined over time",
+    slug: "mining-timelapse",
+    title: "Satellite Timelapse of Mining",
+    views: [
+      {
+        label: "Hobet Mine",
+        media: "maps/hobet_1985_2025_overlay",
+        alt: "Timelapse of satellite images of Hobet Mine, showing more land being mined over time",
+      },
+      {
+        label: "Ruffner Mine",
+        media: "maps/ruffner_1985_2025_overlay",
+        alt: "Timelapse of satellite images of Ruffner Mine, showing more land being mined over time",
+      },
+    ],
     description:
-      "Timelapse showing 40 years of landscape change at a mine in West Virginia, shared on SkyTruth's website and social media posts.",
-  },
-  {
-    slug: "ruffner-mine-timelapse",
-    title: "Satellite Timelapse of Mining: Ruffner Mine",
-    themes: ["Environment"],
-    media: "maps/ruffner_1985_2025_overlay",
-    alt: "Timelapse of satellite images of a mined site, showing more land being mined over time",
-    description:
-      "Timelapse showing 40 years of landscape change at a mine in West Virginia, shared on SkyTruth's website and social media posts.",
+      "Timelapses showing 40 years of landscape change at two mines in West Virginia, shared on SkyTruth's website and social media posts.",
   },
   {
     slug: "sea-surface-temperature",
     title: "Sea Surface Temperature",
-    themes: ["Environment"],
     media: "maps/nasa_sst_2025",
     alt: "Timelapse of global sea surface temperature",
     description:
@@ -44,7 +41,6 @@ export const maps = parseList(mapSchema, [
   {
     slug: "typhoon-halong",
     title: "Typhoon Halong",
-    themes: ["Environment"],
     media: "maps/typhoon_halong",
     alt: "Dashboard showing cellular coverage in Alaska",
     description:
@@ -54,7 +50,6 @@ export const maps = parseList(mapSchema, [
   {
     slug: "hurricane-melissa",
     title: "Hurricane Melissa",
-    themes: ["Environment"],
     media: "maps/hurricane_melissa",
     alt: "Map with arrows from across the U.S. pointing to Jamaica, showing where volunteers traveled",
     description:
@@ -64,7 +59,6 @@ export const maps = parseList(mapSchema, [
   {
     slug: "wildfires-dashboard",
     title: "Fires",
-    themes: ["Environment"],
     media: "maps/dashboard_fires",
     alt: "Dashboard of wildfire incidents across the U.S.",
     description:
@@ -74,7 +68,6 @@ export const maps = parseList(mapSchema, [
   {
     slug: "miami-sea-level-rise",
     title: "Sea Level Rise",
-    themes: ["Environment"],
     media: "maps/Miami_Sea_Level_Rise",
     alt: "Map of projected sea level rise in Miami-Dade County",
     description:
@@ -82,11 +75,9 @@ export const maps = parseList(mapSchema, [
     tools: ["ArcGIS Pro"],
   },
 
-  // Demographic
   {
     slug: "air-pollution-dashboard",
     title: "Air Pollution",
-    themes: ["Demographic"],
     media: "maps/dashboard_air_pollution",
     alt: "Dashboard of air pollution across the U.S.",
     description:
@@ -96,7 +87,6 @@ export const maps = parseList(mapSchema, [
   {
     slug: "geographic-mobility",
     title: "Geographic Mobility Map",
-    themes: ["Demographic"],
     media: "maps/map_party_affiliation",
     alt: "Maps of the party affiliation of voters who moved to Florida, every two years from 2012 to 2022",
     description:
@@ -104,11 +94,9 @@ export const maps = parseList(mapSchema, [
     tools: ["R", "ArcGIS Pro"],
   },
 
-  // Art
   {
     slug: "over-the-years",
     title: "Over the Years",
-    themes: ["Art"],
     media: "maps/Over_the_Years",
     alt: "Digital self portrait overlaid with colored lines showing sea level rise and a timelapse of flooding over a satellite image",
     description:
@@ -122,7 +110,6 @@ export const maps = parseList(mapSchema, [
   {
     slug: "coalescence",
     title: "Coalescence",
-    themes: ["Art"],
     media: "maps/coalescence_full",
     alt: "Portrait in black overlapping a river visualization from dark navy to icy blue",
     description:

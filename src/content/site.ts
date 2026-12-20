@@ -7,6 +7,7 @@ export const site = siteSchema.parse({
   url: "https://via-zhang.github.io",
   author: {
     name: "Olivia Zhang",
+    citationName: "Zhang, O.",
     roles: [
       "GIS Analyst",
       "Software Engineer",

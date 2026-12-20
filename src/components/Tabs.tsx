@@ -11,11 +11,14 @@ export function Tabs({
   tabs,
   selected,
   onSelect,
+  listClassName = "mb-6",
 }: {
   label: string;
   tabs: Tab[];
   selected: number;
   onSelect: (index: number) => void;
+  // Places the tab list, which comes before the panels
+  listClassName?: string;
 }) {
   const id = useId();
 
@@ -39,7 +42,7 @@ export function Tabs({
         role="tablist"
         aria-label={label}
         onKeyDown={handleKeyDown}
-        className="mb-6 inline-flex flex-wrap gap-1 rounded-full border border-line bg-surface p-1"
+        className={`inline-flex flex-wrap gap-1 rounded-full border border-line bg-surface p-1 ${listClassName}`}
       >
         {tabs.map((tab, index) => (
           <button

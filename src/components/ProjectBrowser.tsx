@@ -15,6 +15,8 @@ type ProjectBrowserProps = {
   items: ProjectItem[];
   // Cards rendered on the server, by project slug
   cards: Record<string, ReactNode>;
+  // Section heading shown beside the search box
+  heading: ReactNode;
   // Chip labels
   tags: readonly string[];
   // How many cards each tab shows before "Show more"
@@ -30,6 +32,7 @@ const TABS = [
 export function ProjectBrowser({
   items,
   cards,
+  heading,
   tags,
   limit,
 }: ProjectBrowserProps) {
@@ -84,6 +87,7 @@ export function ProjectBrowser({
     <>
       <FilterBar
         filter={filter}
+        heading={heading}
         tags={tags}
         noun={["project", "projects"]}
         total={items.length}

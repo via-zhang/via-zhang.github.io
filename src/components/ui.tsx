@@ -9,8 +9,36 @@ type SectionProps = {
   intro?: ReactNode;
   // Link to the full page, shown beside the title
   more?: { label: string; href: string };
+  // The content renders the heading itself, beside its search box
+  headingInContent?: boolean;
   children: ReactNode;
 };
+
+type SectionHeadingProps = Pick<
+  SectionProps,
+  "id" | "title" | "eyebrow" | "intro"
+>;
+
+// A section's title, with an optional label above it and intro below it
+export function SectionHeading({
+  id,
+  title,
+  eyebrow,
+  intro,
+}: SectionHeadingProps) {
+  return (
+    <div className="max-w-2xl">
+      {eyebrow && <p className="mb-2 label">{eyebrow}</p>}
+      <h2
+        id={`${id}-title`}
+        className="text-3xl font-semibold tracking-tight sm:text-4xl"
+      >
+        {title}
+      </h2>
+      {intro && <div className="mt-3 text-ink-muted">{intro}</div>}
+    </div>
+  );
+}
 
 // A home page section: anchor, heading and content within the page width
 export function Section({
@@ -19,6 +47,7 @@ export function Section({
   eyebrow,
   intro,
   more,
+  headingInContent = false,
   children,
 }: SectionProps) {
   return (
@@ -28,19 +57,17 @@ export function Section({
       className="border-b border-line py-16 sm:py-20"
     >
       <div className="mx-auto max-w-(--container-page) px-4 sm:px-6">
-        <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
-          <div className="max-w-2xl">
-            {eyebrow && <p className="mb-2 label">{eyebrow}</p>}
-            <h2
-              id={`${id}-title`}
-              className="text-3xl font-semibold tracking-tight sm:text-4xl"
-            >
-              {title}
-            </h2>
-            {intro && <div className="mt-3 text-ink-muted">{intro}</div>}
+        {!headingInContent && (
+          <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+            <SectionHeading
+              id={id}
+              title={title}
+              eyebrow={eyebrow}
+              intro={intro}
+            />
+            {more && <MoreLink href={more.href}>{more.label}</MoreLink>}
           </div>
-          {more && <MoreLink href={more.href}>{more.label}</MoreLink>}
-        </div>
+        )}
         {children}
       </div>
     </section>
