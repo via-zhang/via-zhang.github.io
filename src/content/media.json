@@ -1,0 +1,748 @@
+{
+  "author/Landsat_OZ": {
+    "type": "image",
+    "width": 2592,
+    "height": 556,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "author/Olivia_Zhang_Photo": {
+    "type": "image",
+    "width": 2255,
+    "height": 2255,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "maps/Miami_Sea_Level_Rise": {
+    "type": "image",
+    "width": 2550,
+    "height": 3300,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "maps/Over_the_Years": {
+    "type": "video",
+    "width": 1350,
+    "height": 900,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "maps/burned_leaves": {
+    "type": "image",
+    "width": 4000,
+    "height": 4800,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "maps/coalescence_full": {
+    "type": "image",
+    "width": 2000,
+    "height": 1313,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "maps/dashboard_air_pollution": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "maps/dashboard_fires": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "maps/fl_rem_cartographic": {
+    "type": "image",
+    "width": 1857,
+    "height": 1000,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "maps/hobet_1985_2025_overlay": {
+    "type": "video",
+    "width": 725,
+    "height": 768,
+    "widths": [
+      480
+    ]
+  },
+  "maps/hurricane_melissa": {
+    "type": "image",
+    "width": 1901,
+    "height": 1079,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "maps/map_party_affiliation": {
+    "type": "image",
+    "width": 1667,
+    "height": 1800,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "maps/nasa_sst_2025": {
+    "type": "video",
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "maps/ruffner_1985_2025_overlay": {
+    "type": "video",
+    "width": 690,
+    "height": 768,
+    "widths": [
+      480
+    ]
+  },
+  "maps/typhoon_halong": {
+    "type": "image",
+    "width": 1919,
+    "height": 1079,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/app_bird_art_atlas": {
+    "type": "image",
+    "width": 2560,
+    "height": 1304,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/app_climate_stripes": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/app_florida_plat_puzzles": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/app_satellite_pixels": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/app_sea_level_rise": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/art_over_the_years": {
+    "type": "image",
+    "width": 4500,
+    "height": 3000,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/dashboard_enviro_hazards": {
+    "type": "image",
+    "width": 2880,
+    "height": 1078,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/dashboard_globe_community_science": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/emerge_lesson": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/fnn_dashboard_ex": {
+    "type": "image",
+    "width": 2209,
+    "height": 879,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/geoplan_fgdl": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/land_cover": {
+    "type": "image",
+    "width": 2559,
+    "height": 1494,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/poster_map_ice_shelf_bathymetry": {
+    "type": "image",
+    "width": 3456,
+    "height": 2304,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/poster_radar_qpe": {
+    "type": "image",
+    "width": 3840,
+    "height": 2880,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/pres_shell_mounds": {
+    "type": "image",
+    "width": 1612,
+    "height": 1014,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/progress_tracker": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/proj_emerge_geoai": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/proj_jigsat": {
+    "type": "image",
+    "width": 1919,
+    "height": 1090,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/proj_thrive_search": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/project_globe_land_cover": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/project_tree_classify": {
+    "type": "image",
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/rocky_mountains_esa_banner": {
+    "type": "image",
+    "width": 7559,
+    "height": 3780,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/skytruth_mining": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/story_hurricane_katrina": {
+    "type": "image",
+    "width": 2200,
+    "height": 1700,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/story_lightning": {
+    "type": "image",
+    "width": 3688,
+    "height": 2393,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/story_miami_20240130_sentinel2": {
+    "type": "image",
+    "width": 1440,
+    "height": 765,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "projects/story_shade_our_schools": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/story_voters": {
+    "type": "image",
+    "width": 2546,
+    "height": 1364,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/trubel_data_hub": {
+    "type": "image",
+    "width": 1901,
+    "height": 1199,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/bcls-fellow/hero": {
+    "type": "image",
+    "width": 730,
+    "height": 487,
+    "widths": [
+      480
+    ]
+  },
+  "reflections/carto-art/art_over_the_years": {
+    "type": "video",
+    "width": 1125,
+    "height": 750,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "reflections/carto-art/coalescence_1": {
+    "type": "image",
+    "width": 2000,
+    "height": 1383,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/carto-art/coalescence_2": {
+    "type": "image",
+    "width": 2000,
+    "height": 1383,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/carto-art/exhibit": {
+    "type": "image",
+    "width": 1182,
+    "height": 665,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "reflections/carto-art/fl_everglades_slr_depth_frames": {
+    "type": "image",
+    "width": 1569,
+    "height": 678,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "reflections/gulf-scholars/hero": {
+    "type": "image",
+    "width": 2048,
+    "height": 1358,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/gulf-scholars/poster": {
+    "type": "image",
+    "width": 2048,
+    "height": 1365,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/gulf-scholars/presenting": {
+    "type": "image",
+    "width": 720,
+    "height": 540,
+    "widths": [
+      480
+    ]
+  },
+  "reflections/gulf-scholars/team": {
+    "type": "image",
+    "width": 960,
+    "height": 720,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "reflections/miami-vibrance/Vibrance_of_Miami": {
+    "type": "video",
+    "width": 1125,
+    "height": 750,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "reflections/miami-vibrance/hero": {
+    "type": "image",
+    "width": 4500,
+    "height": 3000,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/miami-vibrance/miami_vnl_timelapse_2013_2023": {
+    "type": "video",
+    "width": 1200,
+    "height": 1200,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "reflections/s3-summit/hero": {
+    "type": "image",
+    "width": 1920,
+    "height": 886,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/s3-summit/s3_attendee_map": {
+    "type": "image",
+    "width": 3300,
+    "height": 2550,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/shell-mounds/figure1": {
+    "type": "image",
+    "width": 1009,
+    "height": 960,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "reflections/shell-mounds/figure2": {
+    "type": "image",
+    "width": 2455,
+    "height": 1060,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/shell-mounds/figure3": {
+    "type": "image",
+    "width": 2030,
+    "height": 1350,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/shell-mounds/figure4": {
+    "type": "image",
+    "width": 2443,
+    "height": 1294,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/shell-mounds/figure5": {
+    "type": "image",
+    "width": 2288,
+    "height": 1249,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/shell-mounds/figure6": {
+    "type": "image",
+    "width": 960,
+    "height": 480,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "reflections/shell-mounds/figure7": {
+    "type": "image",
+    "width": 2420,
+    "height": 1338,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/shell-mounds/figure8": {
+    "type": "image",
+    "width": 1000,
+    "height": 880,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "reflections/shell-mounds/figure9": {
+    "type": "image",
+    "width": 768,
+    "height": 768,
+    "widths": [
+      480
+    ]
+  },
+  "reflections/tree-ai/figure2": {
+    "type": "image",
+    "width": 1767,
+    "height": 607,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/trubel-summer/1_MJ_Projects": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/trubel-summer/2_DSEA_Projects": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/trubel-summer/3_SCGIS": {
+    "type": "image",
+    "width": 4624,
+    "height": 3468,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "reflections/trubel-summer/4_Esri_UC": {
+    "type": "image",
+    "width": 4032,
+    "height": 3024,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "site/Logo_Green": {
+    "type": "image",
+    "width": 1800,
+    "height": 1800,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "site/favicon": {
+    "type": "image",
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "skills/icon_code": {
+    "type": "svg",
+    "width": 640,
+    "height": 512,
+    "extension": ".svg"
+  },
+  "skills/icon_earth": {
+    "type": "svg",
+    "width": 512,
+    "height": 512,
+    "extension": ".svg"
+  },
+  "skills/icon_pen": {
+    "type": "svg",
+    "width": 512,
+    "height": 512,
+    "extension": ".svg"
+  }
+}

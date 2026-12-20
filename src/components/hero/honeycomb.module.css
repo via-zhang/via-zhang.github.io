@@ -1,0 +1,217 @@
+@reference "../../app/globals.css";
+
+/*
+  Honeycomb of pointy-top hexagons.
+  Each layout sets --cols and --rows on the grid, and --x and --y on each cell
+  (in cell widths and rows). A hexagon is 1.1547 times as tall as it is wide,
+  and rows overlap by a quarter of a hexagon's height.
+*/
+
+/*
+  The hero fills the screen below the header, and the honeycomb shrinks to fit it.
+  Below xl the intro sits above a frame that holds the honeycomb.
+  On xl the intro sits in the honeycomb's hole, so the stage holds both.
+*/
+.fill {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+
+  @variant xl {
+    container-type: size;
+    display: grid;
+    place-items: center;
+  }
+}
+
+/* Sets the current layout's columns and rows */
+.stage {
+  --cols: var(--cols-base);
+  --rows: var(--rows-base);
+  --stack: calc((var(--rows) - 1) * 0.75 + 1);
+  --ratio: calc((var(--cols) + 0.5) / (var(--stack) * 1.1547));
+
+  display: contents;
+
+  @variant sm {
+    --cols: var(--cols-sm);
+    --rows: var(--rows-sm);
+  }
+
+  @variant md {
+    --cols: var(--cols-md);
+    --rows: var(--rows-md);
+  }
+
+  @variant lg {
+    --cols: var(--cols-lg);
+    --rows: var(--rows-lg);
+  }
+
+  /* As wide as the page, or narrower so the whole honeycomb fits the screen height */
+  @variant xl {
+    --cols: var(--cols-xl);
+    --rows: var(--rows-xl);
+    display: block;
+    position: relative;
+    width: min(100cqw, 100cqh * var(--ratio));
+  }
+}
+
+/* Above the honeycomb, or in its hole on large desktops */
+.intro {
+  margin-bottom: 2rem;
+
+  @variant xl {
+    position: absolute;
+    z-index: 20;
+    top: var(--hole-top-xl);
+    left: var(--hole-left-xl);
+    width: var(--hole-width-xl);
+    height: var(--hole-height-xl);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* Takes the space left under the intro, which the honeycomb fits inside */
+.frame {
+  flex: 1;
+  min-height: 0;
+  container-type: size;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+
+  @variant xl {
+    container-type: normal;
+    display: block;
+  }
+}
+
+.grid {
+  position: relative;
+  width: min(100cqw, 100cqh * var(--ratio));
+  aspect-ratio: var(--ratio);
+
+  @variant xl {
+    width: 100%;
+  }
+}
+
+.cell {
+  --x: var(--x-base);
+  --y: var(--y-base);
+
+  display: var(--display-base);
+  position: absolute;
+  left: calc(var(--x) / (var(--cols) + 0.5) * 100%);
+  top: calc(var(--y) * 0.75 / var(--stack) * 100%);
+  width: calc(100% / (var(--cols) + 0.5));
+  height: calc(100% / var(--stack));
+  /* Lets the title size its text to the cell */
+  container-type: size;
+
+  @variant sm {
+    --x: var(--x-sm);
+    --y: var(--y-sm);
+    display: var(--display-sm);
+  }
+
+  @variant md {
+    --x: var(--x-md);
+    --y: var(--y-md);
+    display: var(--display-md);
+  }
+
+  @variant lg {
+    --x: var(--x-lg);
+    --y: var(--y-lg);
+    display: var(--display-lg);
+  }
+
+  @variant xl {
+    --x: var(--x-xl);
+    --y: var(--y-xl);
+    display: var(--display-xl);
+  }
+}
+
+/* The image fills a hexagon, inset so neighbors have a gap between them */
+.hexagon {
+  position: absolute;
+  inset: 3%;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  background: var(--line);
+}
+
+.hexagon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* On hover, focus or a first tap, the image darkens and the title shows in white */
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 22% 12%;
+  background: rgb(0 0 0 / 0.65);
+  color: #ffffff;
+  text-align: center;
+  opacity: 0;
+  transition: opacity var(--duration-reveal) ease-out;
+}
+
+.link:hover .overlay,
+.link:focus-visible .overlay,
+.link[data-revealed="true"] .overlay {
+  opacity: 1;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(0.75rem, 9cqi, 1.15rem);
+  font-weight: 600;
+  line-height: 1.15;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+
+.open {
+  font-size: clamp(0.7rem, 7cqi, 0.8rem);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Empty cells drawn as outlines */
+.empty {
+  color: var(--line);
+}
+
+.empty svg {
+  position: absolute;
+  inset: 3%;
+  width: 94%;
+  height: 94%;
+}
+
+/* Reduced motion: the title shows without fading */
+@media (prefers-reduced-motion: reduce) {
+  .overlay {
+    transition: none;
+  }
+}

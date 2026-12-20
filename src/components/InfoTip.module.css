@@ -1,0 +1,14 @@
+/* Info popover: centered on screen, or under its button where anchor positioning is supported */
+.tip {
+  margin: auto;
+  width: min(20rem, calc(100vw - 2rem));
+}
+
+@supports (position-area: bottom) {
+  .tip {
+    inset: auto;
+    margin: 0.5rem 0;
+    position-area: bottom span-right;
+    position-try-fallbacks: flip-inline, flip-block;
+  }
+}
