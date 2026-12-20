@@ -52,6 +52,7 @@ function ExperienceEntry({ experience }: { experience: Experience }) {
               <p className="font-semibold">{role.title}</p>
               <p className="text-sm text-ink-muted">
                 {formatRange(role.start, role.end, true)}
+                {role.partTime && " · Part-time"}
               </p>
             </li>
           ))}

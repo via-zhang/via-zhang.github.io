@@ -12,7 +12,7 @@ export const experiences = parseList(experienceSchema, [
     },
     location: "Remote",
     roles: [
-      { title: "Software Engineer", start: "2026-09" },
+      { title: "Software Engineer", start: "2026-09", partTime: true },
       { title: "Geospatial Intern", start: "2025-09", end: "2026-08" },
     ],
     bullets: [
@@ -36,7 +36,14 @@ export const experiences = parseList(experienceSchema, [
       description:
         "Global Science Team, Data & Technology. Global conservation nonprofit dedicated to protecting wildlife and natural resources.",
     },
-    roles: [{ title: "Enterprise Geospatial Intern", start: "2026-03" }],
+    location: "Washington, D.C. (Summer), Remote (Fall)",
+    roles: [
+      {
+        title: "Enterprise Geospatial Intern",
+        start: "2026-03",
+        partTime: true,
+      },
+    ],
     bullets: [
       "Created interactive maps displaying key priority areas for conservation by developing pipeline to process and combine datasets about conservation values, threats, and mitigation actions using Python and ArcGIS Pro.",
       "Served as main point of contact for access to geospatial software (ArcGIS Pro, Google Earth Engine, ERDAS), providing 50+ licenses and supporting teams with troubleshooting.",
@@ -57,7 +64,13 @@ export const experiences = parseList(experienceSchema, [
         "Research lab (led by Dr. Di Yang) studying human-environment interactions with remote sensing, geospatial AI, and citizen science.",
     },
     location: "University of Florida",
-    roles: [{ title: "Undergraduate Research Assistant", start: "2024-10" }],
+    roles: [
+      {
+        title: "Undergraduate Research Assistant",
+        start: "2024-10",
+        partTime: true,
+      },
+    ],
     bullets: [
       "Led the development of a geospatial AI and participatory science digital curriculum as co-investigator of a grant, presented to 2,000+ students and teachers in Guatemala to support local environmental data collection.",
       "Created tutorials explaining how to analyze citizen science data with Python and Google Earth Engine, designed to raise awareness and encourage more participation in open-source data collection for NASA GLOBE.",
@@ -84,11 +97,7 @@ export const experiences = parseList(experienceSchema, [
     },
     location: "Gainesville, Florida",
     roles: [
-      {
-        title: "Geographic Information Systems (GIS) Analyst",
-        start: "2023-03",
-        end: "2026-12",
-      },
+      { title: "GIS Analyst", start: "2023-03", partTime: true },
       { title: "Intern", start: "2022-05", end: "2023-03" },
     ],
     bullets: [
@@ -111,11 +120,11 @@ export const experiences = parseList(experienceSchema, [
         "Research lab (led by Dr. Nicolas Gauthier) applying AI to the study of biodiversity and cultural history.",
     },
     location: "University of Florida",
-    roles: [{ title: "Research Intern", start: "2024-01" }],
+    roles: [{ title: "Research Intern", start: "2024-01", partTime: true }],
     bullets: [
       "Led creation of 2D/3D web map of U.S. Gulf Coast sea levels from 26,000 years ago to 2150, combining tide-gauge records, IPCC AR6 projections, and ice-age reconstructions.",
       "Fine-tuned open-source object detection models in Python to identify archaeological sites in aerial photographs and LiDAR-derived digital elevation models.",
-      "Tested k-means clustering and random forest classification in R to classify islands in Sentinel-2 satellite imagery.",
+      "Applied machine learning in R to classify land cover on islands in satellite images with 90% accuracy.",
     ],
     categories: ["GIS", "Research", "Coding"],
     tags: ["Research", "ArcGIS Suite", "Python", "High-Performance Computing"],
@@ -131,7 +140,7 @@ export const experiences = parseList(experienceSchema, [
         "The GeoPlan Center provides geospatial data, training, and education to support land use, transportation, and environmental planning in Florida.",
     },
     location: "University of Florida",
-    roles: [{ title: "Student Assistant", start: "2025-05" }],
+    roles: [{ title: "GIS Student Assistant", start: "2025-05" }],
     bullets: [
       "Cleaned, standardized, and updated metadata for 20+ spatial datasets using ArcGIS Pro, featured in the Florida Geographic Data Library, an online library of free geospatial data for Florida.",
       "Created custom ArcGIS Pro tool with ArcPy for data processing with multi-polygons to simplify and standardize workflow.",
@@ -149,7 +158,7 @@ export const experiences = parseList(experienceSchema, [
       description:
         "CDLS grows leaders who solve environmental problems and create pathways to sustainability.",
     },
-    roles: [{ title: "Early-Career Fellow", start: "2024-12" , end: "2026-12" }],
+    roles: [{ title: "Early-Career Fellow", start: "2024-12", end: "2026-12" }],
     bullets: [
       "Helped plan panel discussion about climate resilience, Thriving Futures: Building Climate-Resilient, Equitable, and Economically Sustainable Futures.",
       "Planned curriculum for GIS for Community Health, a program teaching community health promoters and recent graduates how to map issues impacting their communities using QGIS.",
@@ -171,19 +180,24 @@ export const experiences = parseList(experienceSchema, [
     },
     location: "Remote",
     roles: [
-      { title: "Geospatial Data Intern", start: "2024-12", end: "2026-04" },
+      { title: "Geospatial Data Intern", start: "2025-08" },
+      { title: "Programs & GIS Intern", start: "2024-12", end: "2025-08" },
       { title: "Volunteer", start: "2023-12", end: "2024-12" },
     ],
     bullets: [
-      "Developed features for CivicSCape, a full-stack educational platform for place-based learning.",
-      "Curated an open-source geospatial data hub with ArcGIS, making environmental data more accessible for education.",
-      "Helped write grant applications, bringing in $10K+ to support educational programs.",
-      "Planned curriculum and coordinated Data Storytelling for Environmental Action, 3-week program for 50+ young professionals teaching GIS and data analysis.",
+      "Developed automated Python process to organize data in ArcGIS Online across programs, resulting in a 30% decline in storage credit costs.",
+      "Helped facilitate Disaster Resilient Overtown, an educational program for Florida young professionals to gain GIS and data skills for climate and disaster resilience.",
+      "Developed features for CivicScape, a full-stack educational platform for place-based learning.",
+      "Supported grant applications totalling $10K for educational programs.",
+      "Helped plan curriculum and coordinate Data Storytelling for Environmental Action, 3-week program for 50+ young professionals teaching GIS and data analysis.",
+      "Developed repository of publicly-available spatial datasets for students to use for GIS projects.",
       "Helped coordinate Mapping Justice: Gulf Coast, a summer program teaching high school students how to leverage GIS, data, and design to address environmental issues.",
+      "Helped host EcoGIS: Mapping Environmentally Just Futures, a 3-part virtual workshop series for students and young professionals about GIS for environmental justice in Florida.",
     ],
     categories: ["GIS"],
     tags: [
       "ArcGIS Suite",
+      "Python",
       "TypeScript",
       "Git/GitHub",
       "SQL",
@@ -247,7 +261,7 @@ export const experiences = parseList(experienceSchema, [
     location: "University of Florida",
     roles: [{ title: "Co-founder", start: "2024-08", end: "2026-05" }],
     bullets: [
-      "Led leadership team of 6 and managed project teams of 20 students to create products for partner organizations.",
+      "Led leadership team of 6 and managed 4 project teams of 20+ students to create products for partner organizations.",
       "Projects: dashboard visualizing energy savings metrics for Local Energy Alliance Program; data processing support to create accurate artificial reef database for Natrx and CCA Louisiana; student and teacher workshops.",
     ],
     categories: ["Coding"],

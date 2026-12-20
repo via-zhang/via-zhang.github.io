@@ -8,7 +8,8 @@ export const accomplishments = parseList(accomplishmentSchema, [
     category: "Academic Awards",
     title: "Marble-Boyle Undergraduate Achievement Award",
     organization: "American Association of Geographers",
-    year: 2027,
+    year: 2026,
+    endYear: 2027,
     description:
       "Recognized nationally for work bridging geographic science and computer science.",
   },

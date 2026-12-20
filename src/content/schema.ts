@@ -141,6 +141,7 @@ export const roleSchema = z.object({
   start: dateSchema,
   // No end date means the role is current
   end: dateSchema.optional(),
+  partTime: z.boolean().default(false),
 });
 
 export const experienceSchema = z.object({

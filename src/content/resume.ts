@@ -39,7 +39,7 @@ export const resume = resumeSchema.parse({
       id: "trubel",
       bullets: [
         "Curated open-source geospatial data hub with ArcGIS, making environmental data more accessible for education.",
-        "Planned curriculum and coordinated Data Storytelling for Environmental Action, teaching 50+ young professionals ArcGIS Online and data analysis for local climate action, published in a reflection blog post.",
+        "Helped plan curriculum and coordinated Data Storytelling for Environmental Action, teaching 50+ young professionals ArcGIS Online and data analysis for local climate action, published in a reflection blog post.",
         "Helped manage Mapping Justice, a summer program teaching 20 high school students GIS for climate justice.",
         "Supported administrative work: tracking ArcGIS accounts, managing meetings, creating flyers and presentations.",
       ],

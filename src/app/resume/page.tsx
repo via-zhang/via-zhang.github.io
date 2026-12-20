@@ -54,6 +54,7 @@ function ExperienceList({ entries }: { entries: typeof resume.work }) {
               <span className="font-medium italic">{role.title}</span>
               <span className="text-sm text-ink-muted">
                 {formatRange(role.start, role.end, true)}
+                {role.partTime && " · Part-time"}
               </span>
             </li>
           ))}
