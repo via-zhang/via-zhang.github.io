@@ -726,23 +726,5 @@
       480,
       960
     ]
-  },
-  "skills/icon_code": {
-    "type": "svg",
-    "width": 640,
-    "height": 512,
-    "extension": ".svg"
-  },
-  "skills/icon_earth": {
-    "type": "svg",
-    "width": 512,
-    "height": 512,
-    "extension": ".svg"
-  },
-  "skills/icon_pen": {
-    "type": "svg",
-    "width": 512,
-    "height": 512,
-    "extension": ".svg"
   }
 }

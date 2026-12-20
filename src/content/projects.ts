@@ -18,16 +18,16 @@ export const projects = parseList(projectSchema, [
     skills: ["JavaScript", "React", "MapLibre GL", "Digital Art", "Git/GitHub"],
   },
   {
-    slug: "map-gallery",
-    name: "Map Gallery",
+    slug: "olivemaps",
+    name: "OliveMaps: Map Art Shop",
     kind: "led",
     image: "maps/fl_rem_cartographic",
     imageAlt: "Relative elevation maps of three Florida rivers",
-    url: "/maps/",
+    url: "https://www.etsy.com/shop/OliveMaps",
     summary:
-      "A gallery of various maps I have made, from the depth of rivers to the spread of wildfires.",
+      "A small online shop selling original art and map designs on stickers, mugs, and more.",
     blurb:
-      "Maps I've made, from the depth of rivers to the spread of wildfires.",
+      "A small online shop selling original art and map designs on stickers, mugs, and more.",
     tags: ["GIS"],
     skills: ["ArcGIS Suite", "Python"],
   },
