@@ -29,12 +29,12 @@ export function FilterBar({
   return (
     // Wide screens: heading and search box on the first row, chips and count on the second.
     // Narrow screens stack them: heading, chips, search box, count.
-    <div className="mb-6 grid gap-x-6 gap-y-3 sm:grid-cols-[1fr_auto]">
+    <div className="mb-6 grid gap-x-6 sm:grid-cols-[1fr_auto] sm:gap-y-3">
       <div className="sm:col-start-1 sm:row-start-1 sm:self-end">{heading}</div>
       {tags.length > 0 && (
         <ul
           aria-label="Filters"
-          className="flex flex-wrap gap-2 sm:col-start-1 sm:row-start-2"
+          className="flex flex-wrap gap-2 max-sm:mt-3 sm:col-start-1 sm:row-start-2"
         >
           {tags.map((tag) => (
             <li key={tag}>
@@ -50,7 +50,7 @@ export function FilterBar({
           ))}
         </ul>
       )}
-      <div className="relative w-full sm:col-start-2 sm:row-start-1 sm:w-72 sm:self-end">
+      <div className="relative w-full max-sm:mt-3 sm:col-start-2 sm:row-start-1 sm:w-72 sm:self-end">
         <label htmlFor={`${id}-search`} className="sr-only">
           Search {noun[1]}
         </label>
@@ -75,8 +75,9 @@ export function FilterBar({
           className="w-full rounded-full border border-line bg-paper py-2 pr-4 pl-9 text-sm placeholder:text-ink-muted focus-visible:border-ink"
         />
       </div>
-      {/* Holds a line of space so the list below does not shift when the count appears */}
-      <div className="flex min-h-5 items-center justify-end gap-3 text-sm text-ink-muted sm:col-start-2 sm:row-start-2">
+      <div
+        className={`flex items-center justify-end gap-3 text-sm text-ink-muted sm:col-start-2 sm:row-start-2 sm:min-h-5 ${active ? "max-sm:mt-3" : ""}`}
+      >
         {/* Empty until a search or chip narrows the list */}
         <p role="status">
           {active &&

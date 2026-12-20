@@ -6,6 +6,7 @@ type Tab = { label: string; content: ReactNode };
 
 // Tabs following the ARIA pattern: arrow keys, Home and End move between tabs.
 // The parent holds the selected tab, so it can switch tabs itself.
+// The tabs stay on one row; on narrow screens a long label wraps inside its own tab.
 export function Tabs({
   label,
   tabs,
@@ -42,7 +43,7 @@ export function Tabs({
         role="tablist"
         aria-label={label}
         onKeyDown={handleKeyDown}
-        className={`inline-flex flex-wrap gap-1 rounded-full border border-line bg-surface p-1 ${listClassName}`}
+        className={`inline-flex max-w-full gap-1 rounded-3xl border border-line bg-surface p-1 ${listClassName}`}
       >
         {tabs.map((tab, index) => (
           <button
@@ -54,7 +55,7 @@ export function Tabs({
             aria-controls={`${id}-panel-${index}`}
             tabIndex={index === selected ? 0 : -1}
             onClick={() => onSelect(index)}
-            className="rounded-full px-4 py-2 text-sm font-semibold text-ink-muted transition-colors hover:text-ink aria-selected:bg-navy aria-selected:text-on-navy"
+            className="rounded-3xl px-3 py-2 text-center text-sm font-semibold text-balance text-ink-muted transition-colors hover:text-ink aria-selected:bg-navy aria-selected:text-on-navy sm:px-4"
           >
             {tab.label}
           </button>
