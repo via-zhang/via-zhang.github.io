@@ -61,7 +61,7 @@ export const experiences = parseList(experienceSchema, [
     bullets: [
       "Led the development of a geospatial AI and participatory science digital curriculum as co-investigator of a grant, presented to 2,000+ students and teachers in Guatemala to support local environmental data collection.",
       "Created tutorials explaining how to analyze citizen science data with Python and Google Earth Engine, designed to raise awareness and encourage more participation in open-source data collection for NASA GLOBE.",
-      "Leading project to predict tree mortality using machine learning and computer vision based on satellite embeddings and field survey data.",
+      "Built a geospatial AI pipeline combining field, airborne, and satellite data from 30 NEON forest sites to map and forecast tree mortality.",
       "Managing GitHub organization, project website, and lab website.",
       "Helped update two websites and edit course recordings to ensure accessibility and meet ADA compliance.",
     ],
@@ -73,7 +73,6 @@ export const experiences = parseList(experienceSchema, [
       "High-Performance Computing",
       "Grant Writing",
     ],
-    reflections: ["tree-ai"],
   },
   {
     id: "team-rubicon",

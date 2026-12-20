@@ -354,23 +354,6 @@ export const projects = parseList(projectSchema, [
     skills: ["Google Earth Engine", "JavaScript"],
   },
   {
-    slug: "tree-mortality",
-    name: "Mapping Tree Mortality with Satellite Embeddings & Field Surveys",
-    kind: "led",
-    image: "projects/project_tree_classify",
-    imageAlt: "Map of predicted tree mortality in Yellowstone National Park",
-    start: "2025-11",
-    end: "2025-12",
-    url: "https://via-zhang.users.earthengine.app/view/neon-trees",
-    tools: ["Google Earth Engine", "R"],
-    summary:
-      "Interactive web app comparing machine learning methods to map tree mortality using NEON field survey data and Google's Satellite Embeddings.",
-    blurb:
-      "Machine learning maps of tree mortality from satellite embeddings and field surveys.",
-    tags: ["GIS", "AI/ML"],
-    skills: ["Google Earth Engine", "JavaScript", "R/RStudio"],
-  },
-  {
     slug: "miami-sea-level-story",
     name: "Sea Level Rise in Miami",
     kind: "led",
