@@ -148,7 +148,9 @@ export const experiences = parseList(experienceSchema, [
         "The GeoPlan Center provides geospatial data, training, and education to support land use, transportation, and environmental planning in Florida.",
     },
     location: "University of Florida",
-    roles: [{ title: "GIS Student Assistant", start: "2025-05" }],
+    roles: [
+      { title: "GIS Student Assistant", start: "2025-05", end: "2026-12" },
+    ],
     bullets: [
       "Cleaned, standardized, and updated metadata for 20+ spatial datasets using ArcGIS Pro, featured in the Florida Geographic Data Library, an online library of free geospatial data for Florida.",
       "Created custom ArcGIS Pro tool with ArcPy for data processing with multi-polygons to simplify and standardize workflow.",
@@ -188,7 +190,7 @@ export const experiences = parseList(experienceSchema, [
     },
     location: "Remote",
     roles: [
-      { title: "Geospatial Data Intern", start: "2025-08" },
+      { title: "Geospatial Data Intern", start: "2025-08", end: "2026-08" },
       { title: "Programs & GIS Intern", start: "2024-12", end: "2025-08" },
       { title: "Volunteer", start: "2023-12", end: "2024-12" },
     ],
@@ -267,7 +269,7 @@ export const experiences = parseList(experienceSchema, [
       description: "Students build tech projects for nonprofits.",
     },
     location: "University of Florida",
-    roles: [{ title: "Co-founder", start: "2024-08", end: "2026-05" }],
+    roles: [{ title: "Co-founder", start: "2024-08", end: "2026-08" }],
     bullets: [
       "Led leadership team of 6 and managed 4 project teams of 20+ students to create products for partner organizations.",
       "Projects: dashboard visualizing energy savings metrics for Local Energy Alliance Program; data processing support to create accurate artificial reef database for Natrx and CCA Louisiana; student and teacher workshops.",
