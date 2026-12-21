@@ -120,8 +120,9 @@ export const experiences = parseList(experienceSchema, [
         "Research lab (led by Dr. Nicolas Gauthier) applying AI to the study of biodiversity and cultural history.",
     },
     location: "University of Florida",
-    roles: [{ title: "Research Intern", start: "2024-01", partTime: true }],
+    roles: [{ title: "Research Intern", start: "2024-01", end: "2026-12", partTime: true }],
     bullets: [
+      "Built an automated workflow to georeference historical 1900s aerial imagery to 2.5 m accuracy.",
       "Led creation of 2D/3D web map of U.S. Gulf Coast sea levels from 26,000 years ago to 2150, combining tide-gauge records, IPCC AR6 projections, and ice-age reconstructions.",
       "Fine-tuned open-source object detection models in Python to identify archaeological sites in aerial photographs and LiDAR-derived digital elevation models.",
       "Applied machine learning in R to classify land cover on islands in satellite images with 90% accuracy.",
