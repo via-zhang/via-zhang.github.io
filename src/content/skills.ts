@@ -91,7 +91,8 @@ export const skills = parseList(skillSchema, [
   {
     name: "Tableau",
     categories: ["Geospatial & Data Visualization"],
-    summary: "Experienced building interactive dashboards and visualizations with Tableau.",
+    summary:
+      "Experienced building interactive dashboards and visualizations with Tableau.",
   },
 
   // Frontend & Full-Stack
