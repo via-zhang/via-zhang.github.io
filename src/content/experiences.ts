@@ -45,7 +45,7 @@ export const experiences = parseList(experienceSchema, [
       },
     ],
     bullets: [
-      "Created interactive dashboards and maps displaying key priority areas for conservation by developing pipeline to process and combine datasets about conservation values, threats, and mitigation actions using Python and ArcGIS Pro.",
+      "Created interactive dashboards and maps displaying key priority areas for conservation by developing pipeline to process and combine datasets about conservation values, threats, and mitigation actions.",
       "Served as main point of contact for access to geospatial software (ArcGIS Pro, Google Earth Engine, ERDAS), providing 50+ licenses and supporting teams with troubleshooting.",
       "Created maps for international teams, including flood and drought vulnerability maps in Namibia for conservation analysis and green corridor maps in the Democratic Republic of the Congo.",
       "Organized a data catalog to increase access to conservation datasets for download.",
@@ -53,7 +53,7 @@ export const experiences = parseList(experienceSchema, [
       "Helped plan and host annual summit with 100+ attendees and 3 regional community calls to share geospatial projects and technical updates.",
     ],
     categories: ["GIS"],
-    tags: ["GIS", "Microsoft Suite"],
+    tags: ["GIS", "Microsoft Suite", "Programming"],
   },
   {
     id: "geodi-lab",
