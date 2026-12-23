@@ -83,6 +83,16 @@ export const skills = parseList(skillSchema, [
     categories: ["Geospatial & Data Visualization"],
     summary: "Experienced building 3D views of geospatial data with Three.js.",
   },
+  {
+    name: "Power BI",
+    categories: ["Geospatial & Data Visualization"],
+    summary: "Experienced building interactive dashboards with Power BI.",
+  },
+  {
+    name: "Tableau",
+    categories: ["Geospatial & Data Visualization"],
+    summary: "Experienced building interactive dashboards and visualizations with Tableau.",
+  },
 
   // Frontend & Full-Stack
   {
