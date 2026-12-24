@@ -18,6 +18,24 @@ export const projects = parseList(projectSchema, [
     skills: ["JavaScript", "React", "MapLibre GL", "Digital Art", "Git/GitHub"],
   },
   {
+    slug: "shade-our-schools",
+    name: "Mapping Urban Heat Islands at Schools",
+    kind: "led",
+    image: "projects/story_shade_our_schools",
+    imageAlt: "Story map cover about shade and heat at Miami schools",
+    start: "2026-01",
+    end: "2026-04",
+    url: "https://storymaps.arcgis.com/stories/3fd093ae327045c4b6a052c917977cd6",
+    tools: ["Python", "ArcGIS Pro"],
+    organization: "Fairchild Tropical Botanic Garden",
+    summary:
+      "In Miami schools, shaded areas are 10.3°F cooler than areas in the sun. This story map visualizes 1,000 student-collected data points about relationships between shade, ground cover, and heat at schools in South Florida.",
+    blurb:
+      "Shaded areas at Miami schools are 10.3°F cooler. A story map of 1,000 student data points.",
+    tags: ["GIS", "AI/ML", "Writing"],
+    skills: ["Python", "ArcGIS Suite", "Writing"],
+  },
+  {
     slug: "olivemaps",
     name: "OliveMaps: Map Art Shop",
     kind: "led",
@@ -48,75 +66,6 @@ export const projects = parseList(projectSchema, [
     skills: ["JavaScript", "React", "MapLibre GL", "Three.js", "Git/GitHub"],
   },
   {
-    slug: "florida-plat-puzzles",
-    name: "Puzzles of Florida's Past",
-    kind: "led",
-    image: "projects/app_florida_plat_puzzles",
-    imageAlt:
-      "Screenshot of a puzzle made from a hand-drawn 19th-century map of Florida",
-    start: "2026-10",
-    url: "https://via-zhang.github.io/florida-plat-puzzles/",
-    tools: ["Svelte", "Vite", "TypeScript"],
-    organization: "Florida Museum of Natural History",
-    summary:
-      "Puzzle map game to piece together 19th-century hand-drawn maps of Florida.",
-    blurb:
-      "A puzzle game to piece together hand-drawn 19th-century maps of Florida.",
-    tags: ["GIS", "Software"],
-    skills: ["TypeScript", "Svelte", "Git/GitHub"],
-  },
-  {
-    slug: "rocky-mountain-esa-banner",
-    name: "Temperature Data Artwork for Rocky Mountain ESA Chapter",
-    kind: "led",
-    image: "projects/rocky_mountains_esa_banner",
-    imageAlt:
-      "Banner of a mountain range made from a temperature data visualization",
-    start: "2026-07",
-    url: "https://www.nrel.colostate.edu/understanding-temperature-change-through-art-creating-a-banner-for-the-rocky-mountain-chapter/",
-    tools: ["Python", "Inkscape"],
-    summary:
-      "Analyzed temperature change over time for the Rocky Mountain National Park and designed a banner incorporating the data visualization in a mountain range.",
-    blurb:
-      "A banner that turns Rocky Mountain temperature change into a mountain range.",
-    tags: ["Art"],
-    skills: ["Python", "Digital Art"],
-  },
-  {
-    slug: "satellite-pixels",
-    name: "Photo to Satellite Pixel Mosaic",
-    kind: "led",
-    image: "projects/app_satellite_pixels",
-    imageAlt: "Screenshot of a photo rebuilt as a mosaic of satellite images",
-    start: "2026-11",
-    url: "https://via-zhang.github.io/satellite-pixels/",
-    tools: ["Svelte", "Vite", "TypeScript"],
-    summary:
-      "Web app to turn any photo into a mosaic of satellite images from around the world.",
-    blurb:
-      "Turn any photo into a mosaic of satellite images from around the world.",
-    tags: ["Art", "GIS", "Software"],
-    skills: ["TypeScript", "Svelte", "Git/GitHub"],
-  },
-  {
-    slug: "shade-our-schools",
-    name: "Mapping Urban Heat Islands at Schools",
-    kind: "led",
-    image: "projects/story_shade_our_schools",
-    imageAlt: "Story map cover about shade and heat at Miami schools",
-    start: "2026-01",
-    end: "2026-04",
-    url: "https://storymaps.arcgis.com/stories/3fd093ae327045c4b6a052c917977cd6",
-    tools: ["Python", "ArcGIS Pro"],
-    organization: "Fairchild Tropical Botanic Garden",
-    summary:
-      "In Miami schools, shaded areas are 10.3°F cooler than areas in the sun. This story map visualizes 1,000 student-collected data points about relationships between shade, ground cover, and heat at schools in South Florida.",
-    blurb:
-      "Shaded areas at Miami schools are 10.3°F cooler. A story map of 1,000 student data points.",
-    tags: ["GIS", "AI/ML", "Writing"],
-    skills: ["Python", "ArcGIS Suite", "Writing"],
-  },
-  {
     slug: "mountaintop-mining",
     name: "Mapping Impacts of Mining",
     kind: "led",
@@ -140,6 +89,57 @@ export const projects = parseList(projectSchema, [
       "OGC API",
       "Git/GitHub",
     ],
+  },
+  {
+    slug: "florida-plat-puzzles",
+    name: "Puzzles of Florida's Past",
+    kind: "led",
+    image: "projects/app_florida_plat_puzzles",
+    imageAlt:
+      "Screenshot of a puzzle made from a hand-drawn 19th-century map of Florida",
+    start: "2026-10",
+    url: "https://via-zhang.github.io/florida-plat-puzzles/",
+    tools: ["Svelte", "Vite", "TypeScript"],
+    organization: "Florida Museum of Natural History",
+    summary:
+      "Puzzle map game to piece together 19th-century hand-drawn maps of Florida.",
+    blurb:
+      "A puzzle game to piece together hand-drawn 19th-century maps of Florida.",
+    tags: ["GIS", "Software"],
+    skills: ["TypeScript", "Svelte", "Git/GitHub"],
+  },
+  {
+    slug: "satellite-pixels",
+    name: "Photo to Satellite Pixel Mosaic",
+    kind: "led",
+    image: "projects/app_satellite_pixels",
+    imageAlt: "Screenshot of a photo rebuilt as a mosaic of satellite images",
+    start: "2026-11",
+    url: "https://via-zhang.github.io/satellite-pixels/",
+    tools: ["Svelte", "Vite", "TypeScript"],
+    summary:
+      "Web app to turn any photo into a mosaic of satellite images from around the world.",
+    blurb:
+      "Turn any photo into a mosaic of satellite images from around the world.",
+    tags: ["Art", "GIS", "Software"],
+    skills: ["TypeScript", "Svelte", "Git/GitHub"],
+  },
+  {
+    slug: "rocky-mountain-esa-banner",
+    name: "Temperature Data Artwork for Rocky Mountain ESA Chapter",
+    kind: "led",
+    image: "projects/rocky_mountains_esa_banner",
+    imageAlt:
+      "Banner of a mountain range made from a temperature data visualization",
+    start: "2026-07",
+    url: "https://www.nrel.colostate.edu/understanding-temperature-change-through-art-creating-a-banner-for-the-rocky-mountain-chapter/",
+    tools: ["Python", "Inkscape"],
+    summary:
+      "Analyzed temperature change over time for the Rocky Mountain National Park and designed a banner incorporating the data visualization in a mountain range.",
+    blurb:
+      "A banner that turns Rocky Mountain temperature change into a mountain range.",
+    tags: ["Art"],
+    skills: ["Python", "Digital Art"],
   },
   {
     slug: "global-climate-stripes",

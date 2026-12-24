@@ -6,11 +6,13 @@
 //   SVG icons                      -> copied as they are
 //
 // A file is only converted again when its original is newer than the output.
+// Existing outputs and manifest entries are never removed, even if their original is missing.
 
 import { execFile } from "node:child_process";
 import {
   mkdir,
   readdir,
+  readFile,
   rm,
   stat,
   copyFile,
@@ -66,14 +68,13 @@ function widthsFor(originalWidth) {
 }
 
 // Writes AVIF and WebP versions of an image (or a GIF's first frame) at each width
-async function convertImage(source, outputBase, written) {
+async function convertImage(source, outputBase) {
   const { width, height } = await sharp(source).metadata();
   const widths = widthsFor(width);
 
   for (const w of widths) {
     const avif = `${outputBase}-${w}.avif`;
     const webp = `${outputBase}-${w}.webp`;
-    written.add(avif).add(webp);
     if (await isStale(source, avif)) {
       await sharp(source)
         .resize(w)
@@ -92,7 +93,7 @@ async function convertImage(source, outputBase, written) {
 }
 
 // Writes looping MP4 and WebM versions of an animated GIF
-async function convertVideo(source, outputBase, written) {
+async function convertVideo(source, outputBase) {
   // Keep within the maximum width and use even dimensions, which the video codecs need
   const scale = `scale='trunc(min(${VIDEO_MAX_WIDTH},iw)/2)*2':-2:flags=lanczos`;
   const formats = {
@@ -113,7 +114,6 @@ async function convertVideo(source, outputBase, written) {
 
   for (const [extension, codecArgs] of Object.entries(formats)) {
     const output = `${outputBase}.${extension}`;
-    written.add(output);
     if (await isStale(source, output)) {
       try {
         await run(ffmpegPath, [
@@ -139,8 +139,8 @@ async function convertVideo(source, outputBase, written) {
 
 async function main() {
   const files = (await listFiles(SOURCE_DIR)).sort();
-  const manifest = {};
-  const written = new Set();
+  // Start from the existing manifest so images without a local original are kept
+  const manifest = JSON.parse(await readFile(MANIFEST_FILE, "utf8"));
 
   for (const file of files) {
     const extension = path.extname(file).toLowerCase();
@@ -153,15 +153,14 @@ async function main() {
     if (IMAGE_TYPES.includes(extension)) {
       manifest[key] = {
         type: "image",
-        ...(await convertImage(source, outputBase, written)),
+        ...(await convertImage(source, outputBase)),
       };
     } else if (VIDEO_TYPES.includes(extension)) {
-      const poster = await convertImage(source, outputBase, written);
-      await convertVideo(source, outputBase, written);
+      const poster = await convertImage(source, outputBase);
+      await convertVideo(source, outputBase);
       manifest[key] = { type: "video", ...poster };
     } else if (COPY_TYPES.includes(extension)) {
       const output = `${outputBase}${extension}`;
-      written.add(output);
       if (await isStale(source, output)) await copyFile(source, output);
       const { width, height } = await sharp(source).metadata();
       manifest[key] = { type: "svg", width, height, extension };
@@ -170,12 +169,6 @@ async function main() {
       continue;
     }
     console.log(`${key} (${manifest[key].type})`);
-  }
-
-  // Remove outputs whose originals no longer exist
-  for (const file of await listFiles(OUTPUT_DIR)) {
-    const output = path.join(OUTPUT_DIR, file);
-    if (!written.has(output)) await rm(output);
   }
 
   await writeFile(MANIFEST_FILE, `${JSON.stringify(manifest, null, 2)}\n`);
