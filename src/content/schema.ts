@@ -144,6 +144,12 @@ export const roleSchema = z.object({
   partTime: z.boolean().default(false),
 });
 
+// A single bullet, or related bullets grouped under a heading
+export const bulletSchema = z.union([
+  z.string(),
+  z.object({ heading: z.string(), items: z.array(z.string()).min(1) }),
+]);
+
 export const experienceSchema = z.object({
   id: slugSchema,
   organization: z.object({
@@ -154,7 +160,7 @@ export const experienceSchema = z.object({
   location: z.string().optional(),
   // Newest role first
   roles: z.array(roleSchema).min(1),
-  bullets: z.array(z.string()).min(1),
+  bullets: z.array(bulletSchema).min(1),
   categories: z.array(z.enum(experienceCategories)).min(1),
   tags: z.array(z.string()).default([]),
   link: linkSchema.optional(),
@@ -282,6 +288,7 @@ export const siteSchema = z.object({
 
 export type Project = z.infer<typeof projectSchema>;
 export type MapEntry = z.output<typeof mapSchema>;
+export type Bullet = z.infer<typeof bulletSchema>;
 export type Experience = z.infer<typeof experienceSchema>;
 export type Skill = z.infer<typeof skillSchema>;
 export type Education = z.infer<typeof educationSchema>;

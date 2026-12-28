@@ -186,8 +186,8 @@
   },
   "projects/app_sea_level_rise": {
     "type": "image",
-    "width": 2560,
-    "height": 1600,
+    "width": 1920,
+    "height": 1200,
     "widths": [
       480,
       960,
@@ -256,8 +256,8 @@
   },
   "projects/land_cover": {
     "type": "image",
-    "width": 1920,
-    "height": 1200,
+    "width": 2559,
+    "height": 1494,
     "widths": [
       480,
       960,

@@ -47,7 +47,7 @@ export const experiences = parseList(experienceSchema, [
     bullets: [
       "Created interactive dashboards and maps displaying key priority areas for conservation by developing pipeline to process and combine datasets about conservation values, threats, and mitigation actions.",
       "Served as main point of contact for access to geospatial software (ArcGIS Pro, Google Earth Engine, ERDAS), providing 50+ licenses and supporting teams with troubleshooting.",
-      "Created maps for international teams, including flood and drought vulnerability maps in Namibia for conservation analysis and green corridor maps in the Democratic Republic of the Congo.",
+      "Produced maps for international teams, showing flood and drought vulnerability in Namibia and green corridors, forests, and protected areas in the Democratic Republic of the Congo.",
       "Organized a data catalog to increase access to conservation datasets for download.",
       "Developed interactive Power BI dashboard showing internal geospatial software use over time, showcased on staff-wide website.",
       "Helped plan and host annual summit with 100+ attendees and 3 regional community calls to share geospatial projects and technical updates.",
@@ -76,7 +76,6 @@ export const experiences = parseList(experienceSchema, [
       "Created tutorials explaining how to analyze citizen science data with Python and Google Earth Engine, designed to raise awareness and encourage more participation in open-source data collection for NASA GLOBE.",
       "Built a geospatial AI pipeline combining field, airborne, and satellite data from 30 NEON forest sites to map and forecast tree mortality.",
       "Managing GitHub organization, project website, and lab website.",
-      "Helped update two websites and edit course recordings to ensure accessibility and meet ADA compliance.",
     ],
     categories: ["GIS", "Research"],
     tags: [
@@ -196,13 +195,18 @@ export const experiences = parseList(experienceSchema, [
     ],
     bullets: [
       "Developed automated Python process to organize data in ArcGIS Online across programs, resulting in a 30% decline in storage credit costs.",
-      "Helped facilitate Disaster Resilient Overtown, an educational program for Florida young professionals to gain GIS and data skills for climate and disaster resilience.",
       "Developed features for CivicScape, a full-stack educational platform for place-based learning.",
       "Supported grant applications totalling $10K for educational programs.",
-      "Helped plan curriculum and coordinate Data Storytelling for Environmental Action, 3-week program for 50+ young professionals teaching GIS and data analysis.",
       "Developed repository of publicly-available spatial datasets for students to use for GIS projects.",
-      "Helped coordinate Mapping Justice: Gulf Coast, a summer program teaching high school students how to leverage GIS, data, and design to address environmental issues.",
-      "Helped host EcoGIS: Mapping Environmentally Just Futures, a 3-part virtual workshop series for students and young professionals about GIS for environmental justice in Florida.",
+      {
+        heading: "Helped coordinate the following programs",
+        items: [
+          "Mapping Justice: Gulf Coast, a summer program teaching high school students how to leverage GIS, data, and design to address environmental issues.",
+          "EcoGIS: Mapping Environmentally Just Futures, a 3-part virtual workshop series for students and young professionals about GIS for environmental justice in Florida.",
+          "Data Storytelling for Environmental Action, a 3-week program for 50+ young professionals teaching GIS and data analysis.",
+          "Disaster Resilient Overtown, an educational program for Florida young professionals to gain GIS and data skills for climate and disaster resilience.",
+        ],
+      },
     ],
     categories: ["GIS"],
     tags: [
@@ -269,10 +273,20 @@ export const experiences = parseList(experienceSchema, [
       description: "Students build tech projects for nonprofits.",
     },
     location: "University of Florida",
-    roles: [{ title: "Co-founder", start: "2024-08", end: "2026-08" }],
+    roles: [
+      { title: "Co-founder and President", start: "2024-08", end: "2026-08" },
+      { title: "Advisor", start: "2026-08" },
+    ],
     bullets: [
       "Led leadership team of 6 and managed 4 project teams of 20+ students to create products for partner organizations.",
-      "Projects: dashboard visualizing energy savings metrics for Local Energy Alliance Program; data processing support to create accurate artificial reef database for Natrx and CCA Louisiana; student and teacher workshops.",
+      {
+        heading: "Managed the following projects",
+        items: [
+          "Dashboard visualizing energy savings metrics for Local Energy Alliance Program.",
+          "Data processing support to create accurate artificial reef database for Natrx and CCA Louisiana.",
+          "Student and teacher workshops at Student Sustainability Summit and Sustainable Futures Summit.",
+        ],
+      },
     ],
     categories: ["Coding"],
     tags: ["Leadership", "Data Science"],
