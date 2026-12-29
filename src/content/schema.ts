@@ -189,6 +189,7 @@ export const educationSchema = z.object({
   gpa: z.string().optional(),
   minor: z.string().optional(),
   activities: z.array(z.string()).default([]),
+  link: linkSchema.optional(),
   courses: z
     .array(
       z.object({

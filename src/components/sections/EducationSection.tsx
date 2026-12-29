@@ -1,4 +1,4 @@
-import { LinkedText, Section, TabLink } from "@/components/ui";
+import { LinkedText, Section, TabLink, isExternal } from "@/components/ui";
 import { education } from "@/content";
 import { formatDate } from "@/lib/format";
 import { homeSection } from "@/lib/navigation";
@@ -55,6 +55,20 @@ export function EducationSection() {
                     <li key={activity}>{activity}</li>
                   ))}
                 </ul>
+              )}
+
+              {entry.link && (
+                <p className="text-sm font-semibold">
+                  <TabLink
+                    href={entry.link.url}
+                    className="underline underline-offset-4"
+                  >
+                    {entry.link.label}
+                    {isExternal(entry.link.url) && (
+                      <span aria-hidden="true"> ↗</span>
+                    )}
+                  </TabLink>
+                </p>
               )}
 
               {entry.courses.length > 0 && (

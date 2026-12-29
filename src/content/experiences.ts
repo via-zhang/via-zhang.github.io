@@ -8,7 +8,7 @@ export const experiences = parseList(experienceSchema, [
       name: "SkyTruth",
       url: "https://skytruth.org",
       description:
-        "Conservation technology nonprofit applying AI and remote sensing for environmental monitoring.",
+        "Conservation technology nonprofit building open-source tools that turn satellite imagery and geospatial data into environmental insight.",
     },
     location: "Remote",
     roles: [
@@ -201,10 +201,10 @@ export const experiences = parseList(experienceSchema, [
       {
         heading: "Helped coordinate the following programs",
         items: [
+          "Disaster Resilient Overtown, an educational program for Florida young professionals to gain GIS and data skills for climate and disaster resilience.",
+          "Data Storytelling for Environmental Action, a 3-week program for 50+ young professionals teaching GIS and data analysis.",
           "Mapping Justice: Gulf Coast, a summer program teaching high school students how to leverage GIS, data, and design to address environmental issues.",
           "EcoGIS: Mapping Environmentally Just Futures, a 3-part virtual workshop series for students and young professionals about GIS for environmental justice in Florida.",
-          "Data Storytelling for Environmental Action, a 3-week program for 50+ young professionals teaching GIS and data analysis.",
-          "Disaster Resilient Overtown, an educational program for Florida young professionals to gain GIS and data skills for climate and disaster resilience.",
         ],
       },
     ],
@@ -274,8 +274,8 @@ export const experiences = parseList(experienceSchema, [
     },
     location: "University of Florida",
     roles: [
-      { title: "Co-founder and President", start: "2024-08", end: "2026-08" },
       { title: "Advisor", start: "2026-08" },
+      { title: "Co-founder and President", start: "2024-08", end: "2026-08" },
     ],
     bullets: [
       "Led leadership team of 6 and managed 4 project teams of 20+ students to create products for partner organizations.",

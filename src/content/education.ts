@@ -15,6 +15,10 @@ export const education = parseList(educationSchema, [
       "Co-founded the Data Science for Sustainable Development university chapter.",
       "Ambassador for the Geography Department, sharing resources and opportunities with students.",
     ],
+    link: {
+      label: "See my courses as a subway map",
+      url: "https://via-zhang.github.io/course-map/",
+    },
     // Most recent first
     courses: [
       {
