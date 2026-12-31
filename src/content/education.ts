@@ -139,7 +139,7 @@ export const education = parseList(educationSchema, [
         code: "MAD2502",
         name: "Introduction to Computational Math",
         description:
-          "Turning math ideas into Python code, across number theory, linear algebra, probability, and more",
+          "Applying Python for number theory, linear algebra, probability, and more",
       },
       {
         code: "GEO3162C",

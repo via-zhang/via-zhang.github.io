@@ -503,7 +503,7 @@ export const projects = parseList(projectSchema, [
     blurb:
       "Stats panel showing protection coverage by location, protection level, and habitat.",
     tags: ["Software"],
-    skills: ["Git/GitHub", "CI/CD", "Google Cloud", "FastAPI", "SQL"],
+    skills: ["Git/GitHub", "CI/CD", "Docker", "Google Cloud", "FastAPI", "SQL"],
   },
   {
     slug: "geoplan-fgdl",
@@ -514,7 +514,7 @@ export const projects = parseList(projectSchema, [
       "Florida Geographic Data Library Explorer shows a map of Florida with three data layers: Florida Forever Acquisitions, Florida Forever BOT Projects, and Florida Managed Areas.",
     url: "https://fgdl.org/",
     summary:
-      "Cleaned 20+ datasets for public access, following QA/QC principles with clear metadata.",
+      "Cleaned 20+ geospatial datasets for public access, following QA/QC principles with clear metadata.",
     blurb:
       "Cleaned 20+ Florida datasets for public access, with clear metadata.",
     tags: ["GIS"],

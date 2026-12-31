@@ -162,6 +162,12 @@ export const skills = parseList(skillSchema, [
     summary: "Experienced deploying and serving web apps with Cloudflare.",
   },
   {
+    name: "Docker",
+    categories: ["Cloud & Deployment"],
+    summary:
+      "Experienced using Docker containers to develop and run applications.",
+  },
+  {
     name: "Google Cloud",
     categories: ["Cloud & Deployment"],
     summary: "Experienced running cloud workflows with Google Cloud.",
