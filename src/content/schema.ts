@@ -8,10 +8,13 @@ export const monthSchema = z
   .string()
   .regex(/^\d{4}-(0[1-9]|1[0-2])$/, "Use the format YYYY-MM");
 
-// A month (YYYY-MM), or only a year (YYYY) when the month is not known
+// A month (YYYY-MM), a season (YYYY-fall), or only a year (YYYY)
 export const dateSchema = z
   .string()
-  .regex(/^\d{4}(-(0[1-9]|1[0-2]))?$/, "Use the format YYYY-MM or YYYY");
+  .regex(
+    /^\d{4}(-(0[1-9]|1[0-2]|spring|summer|fall|winter))?$/,
+    "Use the format YYYY-MM, YYYY-season (such as 2026-fall) or YYYY",
+  );
 
 // Validates a list of entries; typing the data with the schema's input gives autocomplete in the editor
 export function parseList<T extends z.ZodType>(
@@ -103,6 +106,13 @@ export const projectSchema = z.object({
   location: locationSchema.optional(),
 });
 
+// Project articles (frontmatter of each MDX file); the other details come from the project's entry
+
+export const projectArticleSchema = z.object({
+  title: z.string(),
+  date: z.iso.date().optional(),
+});
+
 // Maps
 
 // One image of a map, or an animation that plays as a looping video
@@ -163,7 +173,7 @@ export const experienceSchema = z.object({
   bullets: z.array(bulletSchema).min(1),
   categories: z.array(z.enum(experienceCategories)).min(1),
   tags: z.array(z.string()).default([]),
-  link: linkSchema.optional(),
+  links: z.array(linkSchema).default([]),
   // Slugs of related reflections
   reflections: z.array(slugSchema).default([]),
 });

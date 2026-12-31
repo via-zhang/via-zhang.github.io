@@ -3,13 +3,12 @@ import { mapSchema, parseList } from "./schema";
 // Map Gallery entries
 export const maps = parseList(mapSchema, [
   {
-    slug: "florida-rivers",
-    title: "Florida Rivers",
-    media: "maps/fl_rem_cartographic",
-    alt: "Relative elevation maps of three rivers in Florida",
+    slug: "world-rivers",
+    title: "Rivers Around the World",
+    media: "maps/world_rivers",
+    alt: "Grid of 12 circular maps with colorful elevation lines around the Mississippi, Amazon, Nile, Yangtze, Danube, Ganges, Mekong, Volga, Colorado, Zambezi, Yukon, and Purus rivers",
     description:
-      "Maps of river Relative Elevation Models (REM) for three rivers in Florida, processed using the Python [RiverREM](https://github.com/OpenTopography/RiverREM) package with data from [NOAA](https://coast.noaa.gov/slrdata/DEMs/FL/index.html) and visualized using ArcGIS Pro.",
-    tools: ["Python (RiverREM)", "ArcGIS Pro"],
+      "12 rivers around the world, visualized using elevation data from AWS Open Data [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (SRTM, USGS, and open elevation sources).",
   },
   {
     slug: "mining-timelapse",
@@ -28,6 +27,15 @@ export const maps = parseList(mapSchema, [
     ],
     description:
       "Timelapses showing 40 years of landscape change at two mines in West Virginia, shared on SkyTruth's website and social media posts.",
+  },
+  {
+    slug: "florida-rivers",
+    title: "Florida Rivers",
+    media: "maps/fl_rem_cartographic",
+    alt: "Relative elevation maps of three rivers in Florida",
+    description:
+      "Maps of river Relative Elevation Models (REM) for three rivers in Florida, processed using the Python [RiverREM](https://github.com/OpenTopography/RiverREM) package with data from [NOAA](https://coast.noaa.gov/slrdata/DEMs/FL/index.html) and visualized using ArcGIS Pro.",
+    tools: ["Python (RiverREM)", "ArcGIS Pro"],
   },
   {
     slug: "sea-surface-temperature",
