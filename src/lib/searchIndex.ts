@@ -1,3 +1,4 @@
+import { bulletText } from "@/lib/bullets";
 import { stripLinks } from "@/lib/inlineLinks";
 import {
   accomplishments,
@@ -54,7 +55,7 @@ export function buildSearchIndex(): SearchEntry[] {
       href: `/#experience-${experience.id}`,
       text: [
         experience.organization.description,
-        ...experience.bullets,
+        ...bulletText(experience.bullets),
         ...experience.tags,
       ],
     })),

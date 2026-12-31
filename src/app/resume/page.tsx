@@ -1,3 +1,4 @@
+import { BulletList } from "@/components/BulletList";
 import { TabLink } from "@/components/ui";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -59,11 +60,10 @@ function ExperienceList({ entries }: { entries: typeof resume.work }) {
             </li>
           ))}
         </ul>
-        <ul className="mt-2 list-disc space-y-1 pl-5 marker:text-ink-muted">
-          {(bullets ?? experience.bullets).map((bullet) => (
-            <li key={bullet}>{bullet}</li>
-          ))}
-        </ul>
+        <BulletList
+          bullets={bullets ?? experience.bullets}
+          className="mt-2 space-y-1"
+        />
       </article>
     );
   });

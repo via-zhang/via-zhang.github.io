@@ -196,8 +196,8 @@
   },
   "projects/app_sea_level_rise": {
     "type": "image",
-    "width": 2560,
-    "height": 1600,
+    "width": 1920,
+    "height": 1200,
     "widths": [
       480,
       960,
@@ -392,8 +392,8 @@
   },
   "projects/proj_jigsat": {
     "type": "image",
-    "width": 1919,
-    "height": 1090,
+    "width": 1643,
+    "height": 918,
     "widths": [
       480,
       960,
@@ -412,8 +412,8 @@
   },
   "projects/project_globe_land_cover": {
     "type": "image",
-    "width": 2560,
-    "height": 1600,
+    "width": 1920,
+    "height": 1200,
     "widths": [
       480,
       960,

@@ -32,7 +32,7 @@ export const resume = resumeSchema.parse({
       bullets: [
         "Led the development of a geospatial AI and participatory science digital curriculum as co-investigator of a grant, presented to 2,000+ students and teachers in Guatemala to support local environmental data collection.",
         "Created coding tutorials explaining how to analyze citizen science data with Python and Google Earth Engine, designed to raise awareness and encourage more participation in data collection for environmental research.",
-        "Helped update two websites and edit course recordings to ensure accessibility and meet ADA compliance.",
+        "Built a geospatial AI pipeline combining field, airborne, and satellite data from 30 NEON forest sites to map and forecast tree mortality.",
       ],
     },
     {

@@ -1,3 +1,4 @@
+import { BulletList } from "@/components/BulletList";
 import { FilteredList } from "@/components/FilteredList";
 import { InfoTip } from "@/components/InfoTip";
 import { ReflectionCard } from "@/components/ReflectionCard";
@@ -11,6 +12,7 @@ import {
 import { experiences, reflections } from "@/content";
 import { visibleCounts } from "@/content/display";
 import { type Experience, experienceCategories } from "@/content/schema";
+import { bulletText } from "@/lib/bullets";
 import { formatRange } from "@/lib/format";
 import { homeSection } from "@/lib/navigation";
 
@@ -60,11 +62,7 @@ function ExperienceEntry({ experience }: { experience: Experience }) {
       </div>
 
       <div className="space-y-4">
-        <ul className="list-disc space-y-2 pl-5 marker:text-ink-muted">
-          {experience.bullets.map((bullet) => (
-            <li key={bullet}>{bullet}</li>
-          ))}
-        </ul>
+        <BulletList bullets={experience.bullets} className="space-y-2" />
         <TagList items={experience.tags} label="Tools" />
         {(experience.links.length > 0 || experience.reflections.length > 0) && (
           <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-semibold">
@@ -109,7 +107,7 @@ export function ExperienceSection() {
             experience.organization.name,
             experience.organization.description,
             ...experience.roles.map((role) => role.title),
-            ...experience.bullets,
+            ...bulletText(experience.bullets),
             ...experience.tags,
           ],
         }))}
