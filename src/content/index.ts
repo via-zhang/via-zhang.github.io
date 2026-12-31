@@ -2,6 +2,7 @@ import { accomplishments } from "./accomplishments";
 import { education } from "./education";
 import { experiences } from "./experiences";
 import { maps } from "./maps";
+import { projectArticles } from "./projectArticles";
 import { projects } from "./projects";
 import { reflections } from "./reflections";
 import { resume } from "./resume";
@@ -54,10 +55,14 @@ assertUnique(
 
 const skillNames = new Set(skills.map((s) => s.name));
 const reflectionSlugs = new Set(reflections.map((r) => r.slug));
+const projectSlugs = new Set(projects.map((p) => p.slug));
 const experienceIds = new Set(experiences.map((e) => e.id));
 
 for (const project of projects) {
   assertKnown("skill", project.skills, skillNames, `Project "${project.slug}"`);
+}
+for (const { slug } of projectArticles) {
+  assertKnown("project", [slug], projectSlugs, `Project article "${slug}"`);
 }
 for (const experience of experiences) {
   assertKnown(
@@ -79,6 +84,7 @@ export {
   education,
   experiences,
   maps,
+  projectArticles,
   projects,
   reflections,
   resume,

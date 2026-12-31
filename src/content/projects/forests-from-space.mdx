@@ -1,0 +1,122 @@
+---
+title: "Forests from Space: Mapping tree mortality from satellite and aerial data"
+---
+
+What can planes, satellites, and aerial photos each tell us about dying forests? This project aims to test and compare methods for mapping tree mortality using a combination of field survey and remote sensing data.
+
+## Background
+
+The National Ecological Observatory Network (NEON) tags trees at sites across the United States over multiple years. NEON also flies over the same sites with a camera, a laser scanner, and an imaging spectrometer. This project examines 30 NEON forest sites, with about 65,000 tagged trees.
+
+One challenge is that many trees can't be seen from above. At four eastern and upper Midwest sites, including Harvard Forest, 84–92% of standing dead trees taller than 5 m sit beneath taller trees. Even visible dead trees can be hard to pick out, as these two plots in California and Washington show. Some are pale or grey, and others look much like the shadows and gaps around them.
+
+![Aerial photos of two forest plots with field-tagged live and dead trees marked](projects/forests-from-space/trees)
+
+## Methodology
+
+### Tree records
+
+I placed every tagged tree on a laser canopy map and kept those that matched a visible crown or had nothing clearly taller within 1.5 m. That left 3,928 records of dead trees and about 61,000 of live ones. Each record is a tree seen on one flight, so the same tree can appear more than once.
+
+### Models
+
+I trained one model to separate dead trees from live ones using NEON's airborne data, and another to predict which living trees would die before the next survey.
+
+Planes only cover small areas, so I also tested whether satellites could extend the map. I used a simpler version of the airborne model to estimate how much of each 30 m square was dead canopy. I then trained a model to predict that number from satellite data. I compared Sentinel-2, Landsat, and AlphaEarth (a set of yearly satellite summaries from Google and Google DeepMind), each on its own and all three together.
+
+Satellite pixels have lower resolution and blur trees together, but aerial photos can show individual trees. The National Agriculture Imagery Program (NAIP) provides imagery every few years, at 1 m or finer. I used 967 photos covering 28 of the 30 sites; the two Alaska sites had none. The NAIP data were added to the satellite model.
+
+### Scoring
+
+The metrics come from forests the model had not seen, where one site was held out, the model was trained on the rest, and this was repeated for each site. In the charts, thin lines show the 95% uncertainty range.
+
+- **Average precision** measures the two tree models. It rewards a model for ranking dead or dying trees above the others. Guessing scores the same as the share of trees that are dead or dying.
+- **Variation explained (R²)** compares the 30 m maps against the airborne estimate.
+
+## Results
+
+### Mapping dead trees
+
+About 6% of the trees are dead, so guessing would score 0.06. The full model scored 0.44.
+
+Measures of water in the canopy were the most useful variable, ahead of greenness. Adding canopy height helped a little, and adding NEON's 10 cm color photos did not help much.
+
+![Bar chart of average precision for finding dead trees: all airborne data 0.44, water and greenness indices 0.41, color photos 0.27, greenness cutoff 0.24, canopy height 0.19](projects/forests-from-space/mapping)
+
+At its working threshold, the model finds about half of the visible dead trees, and 43% of the trees it flags are dead. That is good enough to map where dead trees cluster, but not to count them one by one.
+
+### Forecasting tree death
+
+Predicting which living trees will die before the next survey is harder. Among canopy trees visible from the air, only 2.6% died between surveys, so guessing would score 0.026.
+
+Field measurements and climate together scored 0.064 for those trees. Adding airborne measurements taken before the trees died increased the score to 0.114. Trees that went on to die often already looked drier and less green.
+
+![Bar chart of average precision for forecasting tree death: all data 0.114, airborne only 0.072, field and climate 0.064, tree size only 0.049](projects/forests-from-space/forecast)
+
+Three things stood out in the field records for all tagged trees:
+
+- Trees with recorded damage were more likely to die.
+- Trees shorter than their neighbors were more likely to die.
+- Trees that had been growing slowly were more likely to die.
+
+Death rates at a site were higher in dry years, but dryness did little to show which individual tree would die.
+
+### Satellite data
+
+Combining all three satellite sources worked best, and AlphaEarth was the best single source.
+
+The combined model explained 25% of the variation in dead canopy at new sites. It was better at ranking squares from least to most dead, with a rank correlation of 0.60.
+
+![Bar chart of variation explained by satellite source: all three 0.25, AlphaEarth 0.19, Landsat 0.15, Sentinel-2 0.15, Sentinel-2 greenness 0.04](projects/forests-from-space/satellites)
+
+It also underestimated the areas with the most dead trees, leading us into the next test.
+
+### Aerial photos
+
+Adding aerial photos raised the variation explained from 28% to 31%. Both metrics use only squares with a photo taken within a year of the NEON flight, so they differ slightly from the 25% above. The ranges in the chart overlap, but comparing the two models site by site puts the gain at 1 to 6 percentage points. The score improved at 19 of the 28 sites.
+
+Photos alone explained only 9%, so they work best as a supplement to satellites. Agreement with field plots also rose, but only slightly.
+
+![Bar chart of variation explained: satellites and photos 0.31, satellites only 0.28, photos only 0.09](projects/forests-from-space/photos)
+
+Photos did not solve the problem of scale. In squares where at least 30% of the canopy was dead, the airborne map averaged 37% and the model predicted 13%.
+
+One square kilometer at Soaproot Saddle, California, shows the gap. In 2021, after the 2020 Creek Fire, the airborne map put dead canopy at 28%, and the model predicted 10%.
+
+![Burned forest at Soaproot Saddle: aerial photo, airborne map of dead canopy, and predicted dead canopy](projects/forests-from-space/map)
+
+### Mapping new areas
+
+To see how this could be used in practice, I mapped three forests outside the NEON sites, each 9 km across. I chose them because of reported die-offs: the [2020 Creek Fire](https://www.fire.ca.gov/incidents/2020/9/4/creek-fire) in California, [spruce beetles at Wolf Creek Pass](https://fs.usda.gov/foresthealth/docs/fhh/CO_FHH_2020.pdf) in Colorado, and the [2022 fir die-off](https://www.nbcnews.com/science/environment/firmageddon-researchers-find-11-million-acres-dead-trees-oregon-rcna59671) in Oregon's Fremont-Winema National Forest.
+
+These maps use the full model, with all three satellite sources and the aerial photos. At NEON sites it had not seen, it explained 31% of the variation.
+
+![Aerial photo, predicted dead canopy, and highest-ranked spot for forests at the Creek Fire in California, Wolf Creek Pass in Colorado, and the Warner Mountains in Oregon](projects/forests-from-space/new_areas_full)
+
+From a brief visual check, at the Creek Fire and Wolf Creek Pass, the squares ranked highest had many more dead-looking trees than the ones ranked lower. The map did not help in Oregon, where few trees looked dead in any of the squares and the highest-ranked spot was dry, open woodland. The maps also understated change: the average prediction of dead canopy for the Creek Fire area rose only slightly after the fire.
+
+In practice, a map like this could help decide where to look first. A forest manager could check the highest-ranked spots in aerial photos, rule out false alarms, and then plan field visits. It should not be used to estimate how much forest has died.
+
+## Limitations
+
+### Errors in the airborne map
+
+The airborne map is itself an estimate. Its agreement with field plots is moderate, with a rank correlation of 0.45.
+
+It can also mistake stressed trees for dead ones, which then seem to recover by the next flight. Out of all the squares that were at least 20% dead and had a later flight within four years, 11% saw dead canopy fall by more than half without a matching loss of canopy. Among sites with at least 100 such squares, that was rare at four western conifer sites (under 2%) and most common at sites in Texas, Alabama, Kansas, and Tennessee (35–67%). Some of these drops may be measurement noise instead of recovering trees. This matters because the airborne map is what the satellite and photo models learn from, so they can learn its mistakes too.
+
+### Using the satellite and photo maps
+
+- The maps rank forests by dead canopy fairly well, but they understate the worst areas. They can be used to find hotspots and clusters but not to count dead trees.
+- The satellite model's predicted change between flights only weakly followed the change seen from the air, so the maps should not be considered as yearly death counts.
+- The satellite model did poorly in open pine, savanna, and tropical forests.
+- Parts of the new areas look different from anything in the training data. This applied to 22% of the forest mapped after the Creek Fire, so that map is less certain.
+
+## Data and credits
+
+- Field and airborne data: [National Ecological Observatory Network](https://www.neonscience.org)
+- Aerial photos: USDA National Agriculture Imagery Program, through [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com)
+- Satellite data: Copernicus Sentinel-2 and USGS Landsat
+- Forest cover for the new areas: ESA WorldCover 2021
+- Climate data: TerraClimate
+- The AlphaEarth Foundations Satellite Embedding dataset is produced by Google and Google DeepMind.

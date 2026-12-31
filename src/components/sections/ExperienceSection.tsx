@@ -66,21 +66,19 @@ function ExperienceEntry({ experience }: { experience: Experience }) {
           ))}
         </ul>
         <TagList items={experience.tags} label="Tools" />
-        {(experience.link || experience.reflections.length > 0) && (
+        {(experience.links.length > 0 || experience.reflections.length > 0) && (
           <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-semibold">
-            {experience.link && (
-              <li>
+            {experience.links.map((link) => (
+              <li key={link.url}>
                 <TabLink
-                  href={experience.link.url}
+                  href={link.url}
                   className="underline underline-offset-4"
                 >
-                  {experience.link.label}
-                  {isExternal(experience.link.url) && (
-                    <span aria-hidden="true"> ↗</span>
-                  )}
+                  {link.label}
+                  {isExternal(link.url) && <span aria-hidden="true"> ↗</span>}
                 </TabLink>
               </li>
-            )}
+            ))}
             {experience.reflections.map((slug) => (
               <li key={slug}>
                 <TabLink

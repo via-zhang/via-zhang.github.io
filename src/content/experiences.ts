@@ -23,10 +23,16 @@ export const experiences = parseList(experienceSchema, [
     ],
     categories: ["GIS", "Coding"],
     tags: ["Python", "QGIS", "Google Cloud", "Docker", "SQL", "Git/GitHub"],
-    link: {
-      label: "30×30 Conservation Builder",
-      url: "https://30x30.skytruth.org/conservation-builder",
-    },
+    links: [
+      {
+        label: "30×30 Conservation Builder",
+        url: "https://30x30.skytruth.org/conservation-builder",
+      },
+      {
+        label: "Intern spotlight",
+        url: "https://skytruth.org/blog/geospatial-intern-focuses-skills-on-analyzing-mountaintop-mining-impacts-and-developing-geospatial-software-for-30x30",
+      },
+    ],
   },
   {
     id: "world-wildlife-fund",
@@ -54,6 +60,12 @@ export const experiences = parseList(experienceSchema, [
     ],
     categories: ["GIS"],
     tags: ["GIS", "Microsoft Suite"],
+    links: [
+      {
+        label: "Intern spotlight",
+        url: "https://www.linkedin.com/posts/some-of-the-most-important-conservation-work-share-7498398604814987264-TM_j",
+      },
+    ],
   },
   {
     id: "geodi-lab",
@@ -110,6 +122,12 @@ export const experiences = parseList(experienceSchema, [
     ],
     categories: ["GIS", "Coding"],
     tags: ["ArcGIS Suite", "Writing", "Video Editing", "Python", "Git/GitHub"],
+    links: [
+      {
+        label: "GIS spotlight",
+        url: "https://fireneuralnetwork.com/fountainn/blog/Launching_Into_GIS",
+      },
+    ],
   },
   {
     id: "florida-museum",
@@ -136,7 +154,7 @@ export const experiences = parseList(experienceSchema, [
     ],
     categories: ["GIS", "Research", "Coding"],
     tags: ["Research", "ArcGIS Suite", "Python", "High-Performance Computing"],
-    link: { label: "Lab website", url: "https://nick-gauthier.github.io" },
+    links: [{ label: "Lab website", url: "https://nick-gauthier.github.io" }],
     reflections: ["shell-mounds"],
   },
   {
@@ -175,10 +193,16 @@ export const experiences = parseList(experienceSchema, [
     ],
     categories: ["GIS"],
     tags: ["QGIS", "Teaching"],
-    link: {
-      label: "Fellow profile",
-      url: "https://www.ioes.ucla.edu/person/olivia-zhang",
-    },
+    links: [
+      {
+        label: "Fellow profile",
+        url: "https://www.ioes.ucla.edu/person/olivia-zhang",
+      },
+      {
+        label: "Fellow spotlight",
+        url: "https://www.ioes.ucla.edu/mapping-community-cdls-fellow-olivia-zhang-on-climate-data-storytelling/",
+      },
+    ],
   },
   {
     id: "trubel",
@@ -235,10 +259,12 @@ export const experiences = parseList(experienceSchema, [
     ],
     categories: ["Research", "Coding"],
     tags: ["Python", "High-Performance Computing", "Writing"],
-    link: {
-      label: "Published paper",
-      url: "https://doi.org/10.1109/BigData62323.2024.10825069",
-    },
+    links: [
+      {
+        label: "Published paper",
+        url: "https://doi.org/10.1109/BigData62323.2024.10825069",
+      },
+    ],
   },
   {
     id: "team-rubicon",
@@ -255,10 +281,12 @@ export const experiences = parseList(experienceSchema, [
     ],
     categories: ["GIS"],
     tags: ["ArcGIS Suite"],
-    link: {
-      label: "Team Rubicon GIS Hub",
-      url: "https://geo-teamrubiconusa.hub.arcgis.com/pages/tr-solutions~b98c384a3260441693eac4005adabcb9",
-    },
+    links: [
+      {
+        label: "Team Rubicon GIS Hub",
+        url: "https://geo-teamrubiconusa.hub.arcgis.com/pages/tr-solutions~b98c384a3260441693eac4005adabcb9",
+      },
+    ],
     reflections: ["team-rubicon"],
   },
   {
@@ -276,10 +304,12 @@ export const experiences = parseList(experienceSchema, [
     ],
     categories: ["Coding"],
     tags: ["Leadership", "Data Science"],
-    link: {
-      label: "Projects",
-      url: "https://gainesville.dssdglobal.org/projects",
-    },
+    links: [
+      {
+        label: "Projects",
+        url: "https://gainesville.dssdglobal.org/projects",
+      },
+    ],
     reflections: ["s3-summit"],
   },
 ]);

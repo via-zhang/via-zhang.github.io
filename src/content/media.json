@@ -144,6 +144,16 @@
       1600
     ]
   },
+  "maps/world_rivers": {
+    "type": "image",
+    "width": 4000,
+    "height": 3000,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
   "projects/app_bird_art_atlas": {
     "type": "image",
     "width": 2560,
@@ -238,6 +248,72 @@
     "type": "image",
     "width": 2209,
     "height": 879,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/forests-from-space/forecast": {
+    "type": "image",
+    "width": 1433,
+    "height": 553,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "projects/forests-from-space/map": {
+    "type": "image",
+    "width": 1609,
+    "height": 608,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/forests-from-space/mapping": {
+    "type": "image",
+    "width": 1433,
+    "height": 619,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "projects/forests-from-space/new_areas_full": {
+    "type": "image",
+    "width": 1640,
+    "height": 1620,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/forests-from-space/photos": {
+    "type": "image",
+    "width": 1433,
+    "height": 454,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "projects/forests-from-space/satellites": {
+    "type": "image",
+    "width": 1433,
+    "height": 619,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "projects/forests-from-space/trees": {
+    "type": "image",
+    "width": 1606,
+    "height": 955,
     "widths": [
       480,
       960,

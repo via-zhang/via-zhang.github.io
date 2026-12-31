@@ -1,4 +1,4 @@
-// Dates in the data are YYYY-MM or YYYY, shown with month names ("March 2026")
+// Dates in the data are YYYY-MM, YYYY-season or YYYY, shown in words ("March 2026", "Fall 2026")
 
 const monthFormat = new Intl.DateTimeFormat("en-US", {
   month: "long",
@@ -14,9 +14,12 @@ const dayFormat = new Intl.DateTimeFormat("en-US", {
 });
 
 export function formatDate(date: string): string {
-  const [year, month] = date.split("-").map(Number);
-  if (!month) return String(year);
-  return monthFormat.format(Date.UTC(year, month - 1));
+  const [year, part] = date.split("-");
+  if (!part) return year;
+  const month = Number(part);
+  // A season is a word, shown capitalized
+  if (!month) return `${part[0].toUpperCase()}${part.slice(1)} ${year}`;
+  return monthFormat.format(Date.UTC(Number(year), month - 1));
 }
 
 // A full date (YYYY-MM-DD), as in "December 12, 2025"

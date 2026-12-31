@@ -3,6 +3,23 @@ import { parseList, projectSchema } from "./schema";
 // All projects. Order here is display order: add new projects at the top.
 export const projects = parseList(projectSchema, [
   {
+    slug: "forests-from-space",
+    name: "Forests from Space: Mapping Tree Mortality",
+    kind: "led",
+    image: "projects/forests-from-space/new_areas_full",
+    imageAlt:
+      "Aerial photos and maps of predicted dead canopy for forests in California, Colorado, and Oregon",
+    start: "2026-fall",
+    url: "/projects/forests-from-space/",
+    tools: ["Python"],
+    summary:
+      "Testing and comparing methods to map tree mortality with field surveys, airborne data, satellites, and aerial photos across 30 NEON forest sites.",
+    blurb:
+      "Mapping dead trees with field, airborne, and satellite data from 30 NEON forest sites.",
+    tags: ["GIS", "AI/ML", "Writing"],
+    skills: ["Python", "Writing"],
+  },
+  {
     slug: "bird-art-atlas",
     name: "Bird Art Atlas",
     kind: "led",
