@@ -3,23 +3,6 @@ import { parseList, projectSchema } from "./schema";
 // All projects. Order here is display order: add new projects at the top.
 export const projects = parseList(projectSchema, [
   {
-    slug: "forests-from-space",
-    name: "Forests from Space: Mapping Tree Mortality",
-    kind: "led",
-    image: "projects/forests-from-space/new_areas_full",
-    imageAlt:
-      "Aerial photos and maps of predicted dead canopy for forests in California, Colorado, and Oregon",
-    start: "2026-fall",
-    url: "/projects/forests-from-space/",
-    tools: ["Python"],
-    summary:
-      "Testing and comparing methods to map tree mortality with field surveys, airborne data, satellites, and aerial photos across 30 NEON forest sites.",
-    blurb:
-      "Mapping dead trees with field, airborne, and satellite data from 30 NEON forest sites.",
-    tags: ["GIS", "AI/ML", "Writing"],
-    skills: ["Python", "Writing"],
-  },
-  {
     slug: "bird-art-atlas",
     name: "Bird Art Atlas",
     kind: "led",
@@ -67,20 +50,21 @@ export const projects = parseList(projectSchema, [
     skills: ["ArcGIS Suite", "Python"],
   },
   {
-    slug: "globe-land-cover",
-    name: "GLOBE Land Cover 3D Visualization",
+    slug: "forests-from-space",
+    name: "Forests from Space: Mapping Tree Mortality",
     kind: "led",
-    image: "projects/project_globe_land_cover",
-    imageAlt: "Screenshot of the GLOBE land cover map and 3D visualization",
-    start: "2026-09",
-    url: "https://via-zhang.github.io/globe-land-cover/",
-    tools: ["JavaScript", "React", "MapLibre GL", "Three.js"],
+    image: "projects/forests-from-space/new_areas_full",
+    imageAlt:
+      "Aerial photos and maps of predicted dead canopy for forests in California, Colorado, and Oregon",
+    start: "2026-fall",
+    url: "/projects/forests-from-space/",
+    tools: ["Python"],
     summary:
-      "Interactive map and 3D visualizations of NASA GLOBE land cover observations.",
+      "Testing and comparing methods to map tree mortality with field surveys, airborne data, satellites, and aerial photos across 30 NEON forest sites.",
     blurb:
-      "Interactive map and 3D views of NASA GLOBE land cover observations.",
-    tags: ["GIS", "Software"],
-    skills: ["JavaScript", "React", "MapLibre GL", "Three.js", "Git/GitHub"],
+      "Mapping dead trees with field, airborne, and satellite data from 30 NEON forest sites.",
+    tags: ["GIS", "AI/ML", "Writing"],
+    skills: ["Python", "Writing"],
   },
   {
     slug: "mountaintop-mining",
@@ -106,6 +90,22 @@ export const projects = parseList(projectSchema, [
       "OGC API",
       "Git/GitHub",
     ],
+  },
+  {
+    slug: "globe-land-cover",
+    name: "GLOBE Land Cover 3D Visualization",
+    kind: "led",
+    image: "projects/project_globe_land_cover",
+    imageAlt: "Screenshot of the GLOBE land cover map and 3D visualization",
+    start: "2026-09",
+    url: "https://via-zhang.github.io/globe-land-cover/",
+    tools: ["JavaScript", "React", "MapLibre GL", "Three.js"],
+    summary:
+      "Interactive map and 3D visualizations of NASA GLOBE land cover observations.",
+    blurb:
+      "Interactive map and 3D views of NASA GLOBE land cover observations.",
+    tags: ["GIS", "Software"],
+    skills: ["JavaScript", "React", "MapLibre GL", "Three.js", "Git/GitHub"],
   },
   {
     slug: "florida-plat-puzzles",
