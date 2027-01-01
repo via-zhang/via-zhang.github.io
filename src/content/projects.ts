@@ -36,20 +36,6 @@ export const projects = parseList(projectSchema, [
     skills: ["Python", "ArcGIS Suite", "Writing"],
   },
   {
-    slug: "olivemaps",
-    name: "OliveMaps: Map Art Shop",
-    kind: "led",
-    image: "maps/fl_rem_cartographic",
-    imageAlt: "Relative elevation maps of three Florida rivers",
-    url: "https://www.etsy.com/shop/OliveMaps",
-    summary:
-      "A small online shop selling original art and map designs on stickers, mugs, and more.",
-    blurb:
-      "A small online shop selling original art and map designs on stickers, mugs, and more.",
-    tags: ["GIS"],
-    skills: ["ArcGIS Suite", "Python"],
-  },
-  {
     slug: "forests-from-space",
     name: "Forests from Space: Mapping Tree Mortality",
     kind: "led",
@@ -60,7 +46,7 @@ export const projects = parseList(projectSchema, [
     url: "/projects/forests-from-space/",
     tools: ["Python"],
     summary:
-      "Testing and comparing methods to map tree mortality with field surveys, airborne data, satellites, and aerial photos across 30 NEON forest sites.",
+      "Comparing geospatial AI methods to map tree mortality with field surveys, airborne data, satellites, and aerial photos across 30 NEON forest sites.",
     blurb:
       "Mapping dead trees with field, airborne, and satellite data from 30 NEON forest sites.",
     tags: ["GIS", "AI/ML", "Writing"],
@@ -90,22 +76,6 @@ export const projects = parseList(projectSchema, [
       "OGC API",
       "Git/GitHub",
     ],
-  },
-  {
-    slug: "globe-land-cover",
-    name: "GLOBE Land Cover 3D Visualization",
-    kind: "led",
-    image: "projects/project_globe_land_cover",
-    imageAlt: "Screenshot of the GLOBE land cover map and 3D visualization",
-    start: "2026-09",
-    url: "https://via-zhang.github.io/globe-land-cover/",
-    tools: ["JavaScript", "React", "MapLibre GL", "Three.js"],
-    summary:
-      "Interactive map and 3D visualizations of NASA GLOBE land cover observations.",
-    blurb:
-      "Interactive map and 3D views of NASA GLOBE land cover observations.",
-    tags: ["GIS", "Software"],
-    skills: ["JavaScript", "React", "MapLibre GL", "Three.js", "Git/GitHub"],
   },
   {
     slug: "florida-plat-puzzles",
@@ -143,6 +113,25 @@ export const projects = parseList(projectSchema, [
     skills: ["JavaScript", "React", "Node.js", "D3.js", "Git/GitHub"],
   },
   {
+    slug: "emerge-geoai",
+    name: "GeoAI for Participatory Science",
+    kind: "led",
+    image: "projects/proj_emerge_geoai",
+    imageAlt: "Cover page of the GeoAI for Participatory Science lessons",
+    start: "2026-01",
+    end: "2026-04",
+    url: "https://geo-di-lab.github.io/emerge-geoai/intro.html",
+    tools: ["Python"],
+    organization:
+      "Geospatial Digital Informatics Lab at the University of Florida",
+    summary:
+      "As co-investigator of a project funded by an ESIP grant, I developed educational lessons about how to apply geospatial AI to analyze data from participatory science projects, such as iNaturalist and GLOBE.",
+    blurb:
+      "Lessons on using geospatial AI with iNaturalist and GLOBE data, funded by an ESIP grant.",
+    tags: ["GIS", "AI/ML", "Writing"],
+    skills: ["Python", "Writing", "Grant Writing", "Git/GitHub"],
+  },
+  {
     slug: "rocky-mountain-esa-banner",
     name: "Temperature Data Artwork for Rocky Mountain ESA Chapter",
     kind: "led",
@@ -177,23 +166,34 @@ export const projects = parseList(projectSchema, [
     skills: ["TypeScript", "Svelte", "Git/GitHub"],
   },
   {
-    slug: "emerge-geoai",
-    name: "GeoAI for Participatory Science",
+    slug: "olivemaps",
+    name: "OliveMaps: Map Art Shop",
     kind: "led",
-    image: "projects/proj_emerge_geoai",
-    imageAlt: "Cover page of the GeoAI for Participatory Science lessons",
-    start: "2026-01",
-    end: "2026-04",
-    url: "https://geo-di-lab.github.io/emerge-geoai/intro.html",
-    tools: ["Python"],
-    organization:
-      "Geospatial Digital Informatics Lab at the University of Florida",
+    image: "maps/fl_rem_cartographic",
+    imageAlt: "Relative elevation maps of three Florida rivers",
+    url: "https://www.etsy.com/shop/OliveMaps",
     summary:
-      "As co-investigator of a project funded by an ESIP grant, I developed educational lessons about how to apply geospatial AI to analyze data from participatory science projects, such as iNaturalist and GLOBE.",
+      "A small online shop selling original art and map designs on stickers, mugs, and more.",
     blurb:
-      "Lessons on using geospatial AI with iNaturalist and GLOBE data, funded by an ESIP grant.",
-    tags: ["GIS", "AI/ML", "Writing"],
-    skills: ["Python", "Writing", "Grant Writing", "Git/GitHub"],
+      "A small online shop selling original art and map designs on stickers, mugs, and more.",
+    tags: ["GIS"],
+    skills: ["ArcGIS Suite", "Python"],
+  },
+  {
+    slug: "globe-land-cover",
+    name: "GLOBE Land Cover 3D Visualization",
+    kind: "led",
+    image: "projects/project_globe_land_cover",
+    imageAlt: "Screenshot of the GLOBE land cover map and 3D visualization",
+    start: "2026-09",
+    url: "https://via-zhang.github.io/globe-land-cover/",
+    tools: ["JavaScript", "React", "MapLibre GL", "Three.js"],
+    summary:
+      "Interactive map and 3D visualizations of NASA GLOBE land cover observations.",
+    blurb:
+      "Interactive map and 3D views of NASA GLOBE land cover observations.",
+    tags: ["GIS", "Software"],
+    skills: ["JavaScript", "React", "MapLibre GL", "Three.js", "Git/GitHub"],
   },
   {
     slug: "sea-level-rise",
@@ -340,23 +340,6 @@ export const projects = parseList(projectSchema, [
       "A searchable research database used by 300+ community leaders in Central Florida.",
     tags: ["Software"],
     skills: ["TypeScript", "React", "Git/GitHub"],
-  },
-  {
-    slug: "trubel-data-hub",
-    name: "Geospatial Data Hub",
-    kind: "contributed",
-    image: "projects/trubel_data_hub",
-    imageAlt: "Screenshot of the trubel&co geospatial data hub",
-    start: "2025-06",
-    end: "2025-08",
-    url: "https://data.trubel.co/",
-    tools: ["Airtable", "ArcGIS"],
-    organization: "trubel&co",
-    summary:
-      "As an intern at trubel&co, I helped curate a geospatial data hub, used by teachers for class activities.",
-    blurb: "A curated geospatial data hub that teachers use in class.",
-    tags: ["GIS"],
-    skills: ["ArcGIS Suite"],
   },
   {
     slug: "land-cover-change",
@@ -520,6 +503,23 @@ export const projects = parseList(projectSchema, [
     blurb:
       "Cleaned 20+ Florida datasets for public access, with clear metadata.",
     tags: ["GIS"],
+  },
+  {
+    slug: "trubel-data-hub",
+    name: "Geospatial Data Hub",
+    kind: "contributed",
+    image: "projects/trubel_data_hub",
+    imageAlt: "Screenshot of the trubel&co geospatial data hub",
+    start: "2025-06",
+    end: "2025-08",
+    url: "https://data.trubel.co/",
+    tools: ["Airtable", "ArcGIS"],
+    organization: "trubel&co",
+    summary:
+      "As an intern at trubel&co, I helped curate a geospatial data hub, used by teachers for class activities.",
+    blurb: "A curated geospatial data hub that teachers use in class.",
+    tags: ["GIS"],
+    skills: ["ArcGIS Suite"],
   },
   {
     slug: "fnn-dashboard",

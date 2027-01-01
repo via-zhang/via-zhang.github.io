@@ -22,11 +22,13 @@ I placed every tagged tree on a laser canopy map and kept those that matched a v
 
 ### Models
 
-I trained one model to separate dead trees from live ones using NEON's airborne data, and another to predict which living trees would die before the next survey.
+The main models all use [LightGBM](https://lightgbm.readthedocs.io), a gradient-boosted decision tree method. It builds hundreds of small decision trees in sequence, each one correcting the errors of those before it. I used it in two forms: classifiers, which estimate the chance that a tree is dead or will die, and regressors, which estimate an amount.
 
-Planes only cover small areas, so I also tested whether satellites could extend the map. I used a simpler version of the airborne model to estimate how much of each 30 m square was dead canopy. I then trained a model to predict that number from satellite data. I compared Sentinel-2, Landsat, and AlphaEarth (a set of yearly satellite summaries from Google and Google DeepMind), each on its own and all three together.
+I trained one classifier (400 decision trees) to separate dead trees from live ones using NEON's airborne data, and another (also 400) to predict which living trees would die before the next survey. To see which field and climate factors were linked to tree mortality, I also fit a discrete-time survival model, a regression that accounts for the years between surveys and for differences between sites. To set a baseline, the greenness cutoff is a single threshold (no training), and the forecast from tree size alone uses the same type of survival regression.
 
-Satellite pixels have lower resolution and blur trees together, but aerial photos can show individual trees. The National Agriculture Imagery Program (NAIP) provides imagery every few years, at 1 m or finer. I used 967 photos covering 28 of the 30 sites; the two Alaska sites had none. The NAIP data were added to the satellite model.
+Planes only cover small areas, so I also tested whether satellites could extend the map. I used a simpler version of the airborne classifier to estimate how much of each 30 m square was dead canopy. I then trained a LightGBM regressor (300 decision trees) to predict that number from satellite data. I compared Sentinel-2, Landsat, and AlphaEarth (a set of yearly satellite summaries from Google and Google DeepMind), each on its own and all three together.
+
+Satellite pixels have lower resolution and blur trees together, but aerial photos can show individual trees. The National Agriculture Imagery Program (NAIP) provides imagery every few years, at 1 m or finer. I used 967 photos covering 28 of the 30 sites; the two Alaska sites had none. I summarized the photos for each 30 m square and added them to the satellite regressor, keeping the same settings.
 
 ### Scoring
 
