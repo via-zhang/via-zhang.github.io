@@ -792,5 +792,118 @@
       480,
       960
     ]
+  },
+  "projects/satellite-pixels/export": {
+    "type": "video",
+    "width": 800,
+    "height": 600,
+    "widths": [
+      480
+    ]
+  },
+  "projects/satellite-pixels/styles": {
+    "type": "image",
+    "width": 2400,
+    "height": 1800,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/satellite-pixels/winds": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/satellite-pixels/explore": {
+    "type": "video",
+    "width": 1280,
+    "height": 800,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "projects/satellite-pixels/adjust": {
+    "type": "video",
+    "width": 1280,
+    "height": 800,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "projects/satellite-pixels/wind": {
+    "type": "video",
+    "width": 1280,
+    "height": 800,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "projects/global-climate-stripes/chart": {
+    "type": "image",
+    "width": 1820,
+    "height": 674,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/global-climate-stripes/chooser": {
+    "type": "image",
+    "width": 1120,
+    "height": 700,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "projects/global-climate-stripes/download": {
+    "type": "image",
+    "width": 1200,
+    "height": 752,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "projects/global-climate-stripes/phone": {
+    "type": "image",
+    "width": 1800,
+    "height": 1808,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/global-climate-stripes/cover": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "projects/satellite-pixels/cover": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
   }
 }

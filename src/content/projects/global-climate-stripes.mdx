@@ -1,0 +1,85 @@
+---
+title: "Global Climate Stripes: See and hear temperature change anywhere"
+---
+
+What does climate change look and sound like where you live? Global Climate Stripes turns more than a century of temperature data into colored stripes or a vinyl record, for any area you draw on a globe.
+
+**[Open the site](https://via-zhang.github.io/global-climate-stripes/)**
+
+![Opening screen asking how you would like to explore climate change, with a choice of Stripes or Vinyl](projects/global-climate-stripes/chooser)
+
+## See it as stripes
+
+Spin the globe, draw a rectangle or polygon, and each year since 1850 becomes a stripe, from blue (cooler) to red (warmer). Hover over a stripe to see its temperature, or switch between land and ocean.
+
+In this example from Western Europe, the land in 2022 was 3.1°F warmer than the 1981–2010 average, and the nearby ocean was 1.9°F warmer.
+
+<video
+  controls
+  playsInline
+  preload="none"
+  width="1280"
+  height="800"
+  poster="/videos/global-climate-stripes/stripes.jpg"
+  aria-label="Screen recording, no sound: drawing a rectangle over Western Europe, then comparing its land and ocean stripes"
+>
+  <source src="/videos/global-climate-stripes/stripes.mp4" type="video/mp4" />
+</video>
+
+You can download the stripes as an image, with or without labels.
+
+![Downloaded climate stripes for land in Western Europe, mostly blue in the 1800s and dark red by the 2020s](projects/global-climate-stripes/download)
+
+## Hear it as a record
+
+In the vinyl view, each ring is one year since 1900, and each year plays one note. Warmer years play higher notes, the drums get busier as the 10-year average rises, and the background crackle grows with the heat.
+
+Here is Alaska from 1999 to 2025. Listen for 2016 and 2019, two unusually hot years that reach the highest notes on the record. The music starts about nine seconds in, after the area is drawn.
+
+<video
+  controls
+  playsInline
+  preload="none"
+  width="1280"
+  height="800"
+  poster="/videos/global-climate-stripes/vinyl.jpg"
+  aria-label="Screen recording with sound: drawing a polygon around Alaska, then playing its temperature record from 1999 to 2025"
+>
+  <source src="/videos/global-climate-stripes/vinyl.mp4" type="video/mp4" />
+</video>
+
+## Interact with the music
+
+Drag the needle to jump to another year, change the speed, or choose "Data only" to remove the lofi backing and hear just the melody and crackle.
+
+<video
+  controls
+  playsInline
+  preload="none"
+  width="1280"
+  height="800"
+  poster="/videos/global-climate-stripes/controls.jpg"
+  aria-label="Screen recording with sound: dragging the needle, doubling the speed, switching to data only, and clicking a year in the chart"
+>
+  <source src="/videos/global-climate-stripes/controls.mp4" type="video/mp4" />
+</video>
+
+A chart below the record shows how the temperatures become music. Click any year to play from there.
+
+![Chart of Alaska's yearly temperatures from 1900 to 2025, with the melody notes, chords and drum beats lined up with each year](projects/global-climate-stripes/chart)
+
+## Take it anywhere
+
+Both views work on a phone. [Try it here](https://via-zhang.github.io/global-climate-stripes/)!
+
+![Two phone screens: climate stripes for an area of northwest Africa, and the same area playing as a vinyl record](projects/global-climate-stripes/phone)
+
+## How it's made
+
+App built with React, TypeScript, Tailwind CSS, MapLibre GL, and D3, and all of the sound is generated in the browser with the Web Audio API.
+
+## Data and credits
+
+- Inspired by the [climate stripes](https://www.reading.ac.uk/planet/climate-resources/climate-stripes) created by Professor Ed Hawkins
+- Temperature data: [Berkeley Earth](https://berkeleyearth.org), averaged by year, licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+- Map: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors

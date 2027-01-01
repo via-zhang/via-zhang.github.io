@@ -1,0 +1,49 @@
+---
+title: "Satellite Pixels: Remaking photos with satellite images and wind"
+---
+
+What if every pixel in a photo were a real place on Earth? Or if the winds of a storm could repaint it? [Satellite Pixels](https://via-zhang.github.io/satellite-pixels/) is a project blending data and art.
+
+![A Grand Canyon photo in three parts: the original, a mosaic of satellite images, and wind lines sweeping the colors along](projects/satellite-pixels/styles)
+
+_One photo of the Grand Canyon, from left to right: original, satellite, and wind._
+
+## Satellite: every pixel is a place
+
+The satellite style swaps each pixel for a satellite image of about the same color, chosen from a library of 2,000+ images. Hover over any tile to see where it is, or click it for a closer look and a link to the location in Google Maps.
+
+The horizon in this photo includes Death Valley, the Atlas Mountains in Morocco, and the Okavango Delta in Botswana. Some tiles are infrared images, which add pinks and purples that are rare in natural color.
+
+![Recording of zooming into a mosaic of the Grand Canyon and hovering over tiles to see the name of each place](projects/satellite-pixels/explore)
+
+Use fewer tiles for an abstract look, or more to bring back the detail. A slider compares the result with the original photo.
+
+![Recording of changing the number of tiles in a mosaic of a desert trail, then sliding between the original photo and the mosaic](projects/satellite-pixels/adjust)
+
+## Wind: colors in motion
+
+The wind style is inspired by the swirling skies of Van Gogh's _The Starry Night_. Moving lines represent wind data from around the world and carry the photo's colors with them.
+
+The Carry slider sets how far the colors travel, from a still photo under moving lines to one fully swept up in the wind. You can also change the thickness, speed, and length of the lines.
+
+![Recording of a river at dusk swirling in the wind as the Carry and Line thickness sliders move](projects/satellite-pixels/wind)
+
+Each photo starts with a random wind pattern from a set of 24, captured around the world between 2021 and 2025. Pick another by its location and date, or shuffle for a random one.
+
+![List of wind patterns to choose from, each with a preview, location, and date](projects/satellite-pixels/winds)
+
+## Save and share
+
+Both styles can be saved as an image, and wind can also be saved as a short looping GIF, like this one made with winds from between Bermuda and the Bahamas on September 30, 2025.
+
+![Looping animation of the Grand Canyon at sunset with its colors swirling around two storms](projects/satellite-pixels/export)
+
+Photos are never uploaded to a server. Everything happens in your browser.
+
+## How it's made
+
+App built with Svelte, TypeScript, and WebGL, using Python to prepare the satellite and wind data.
+
+**[Try it with your own photo](https://via-zhang.github.io/satellite-pixels/)**
+
+_Satellite imagery: [Sentinel-2 cloudless 2016](https://s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data, CC BY 4.0), USDA/USGS NAIP, and NASA GIBS. Wind: NOAA Global Forecast System. Place names: GeoNames (CC BY 4.0)._

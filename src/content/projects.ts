@@ -129,15 +129,16 @@ export const projects = parseList(projectSchema, [
     slug: "satellite-pixels",
     name: "Photo to Satellite Pixel Mosaic",
     kind: "led",
-    image: "projects/app_satellite_pixels",
-    imageAlt: "Screenshot of a photo rebuilt as a mosaic of satellite images",
+    image: "projects/satellite-pixels/cover",
+    imageAlt:
+      "Photo of a river at dusk, half rebuilt from satellite images and half swirling along wind lines",
     start: "2026-11",
-    url: "https://via-zhang.github.io/satellite-pixels/",
+    url: "/projects/satellite-pixels/",
     tools: ["Svelte", "Vite", "TypeScript"],
     summary:
-      "Web app to turn any photo into a mosaic of satellite images from around the world.",
+      "Web app to turn any photo into a mosaic of satellite images from around the world, or paint its colors along wind patterns.",
     blurb:
-      "Turn any photo into a mosaic of satellite images from around the world.",
+      "Turn any photo into a mosaic of satellite images, or paint its colors along wind patterns.",
     tags: ["Art", "GIS", "Software"],
     skills: ["TypeScript", "Svelte", "Git/GitHub"],
   },
@@ -162,15 +163,16 @@ export const projects = parseList(projectSchema, [
     slug: "global-climate-stripes",
     name: "Global Climate Stripes",
     kind: "led",
-    image: "projects/app_climate_stripes",
+    image: "projects/global-climate-stripes/cover",
     imageAlt:
-      "Screenshot of climate stripes generated for an area drawn on a map",
+      "Globe with an area of Western Europe selected, above its temperature history shown as climate stripes and as a vinyl record",
     start: "2026-07",
-    url: "https://via-zhang.github.io/global-climate-stripes/",
+    url: "/projects/global-climate-stripes/",
     tools: ["Node.js", "React", "D3.js"],
     summary:
-      "Interactive web app visualizing temperature change for a drawn area, inspired by the climate stripes created by Professor Ed Hawkins.",
-    blurb: "Draw any area to see its temperature change as climate stripes.",
+      "Interactive web app that turns temperature change for any area you draw into climate stripes or a playable vinyl record, inspired by the climate stripes created by Professor Ed Hawkins.",
+    blurb:
+      "Draw any area to see its temperature change as stripes or hear it as a vinyl record.",
     tags: ["GIS", "Software"],
     skills: ["JavaScript", "React", "Node.js", "D3.js", "Git/GitHub"],
   },
@@ -342,7 +344,7 @@ export const projects = parseList(projectSchema, [
   {
     slug: "trubel-data-hub",
     name: "Geospatial Data Hub",
-    kind: "led",
+    kind: "contributed",
     image: "projects/trubel_data_hub",
     imageAlt: "Screenshot of the trubel&co geospatial data hub",
     start: "2025-06",
