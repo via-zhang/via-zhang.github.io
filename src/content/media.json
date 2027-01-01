@@ -905,5 +905,15 @@
       960,
       1600
     ]
+  },
+  "projects/florida_pixels": {
+    "type": "image",
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
   }
 }

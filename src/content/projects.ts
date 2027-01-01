@@ -45,6 +45,8 @@ export const projects = parseList(projectSchema, [
     start: "2026-fall",
     url: "/projects/forests-from-space/",
     tools: ["Python"],
+    organization:
+      "Geospatial Digital Informatics Lab at the University of Florida",
     summary:
       "Comparing geospatial AI methods to map tree mortality with field surveys, airborne data, satellites, and aerial photos across 30 NEON forest sites.",
     blurb:
@@ -87,7 +89,8 @@ export const projects = parseList(projectSchema, [
     start: "2026-10",
     url: "https://via-zhang.github.io/florida-plat-puzzles/",
     tools: ["Svelte", "Vite", "TypeScript"],
-    organization: "Florida Museum of Natural History",
+    organization:
+      "AI for Human Ecology Lab at the Florida Museum of Natural History",
     summary:
       "Puzzle map game to piece together 19th-century hand-drawn maps of Florida.",
     blurb:
@@ -149,6 +152,23 @@ export const projects = parseList(projectSchema, [
     skills: ["Python", "Digital Art"],
   },
   {
+    slug: "hurricane-geoai",
+    name: "Mapping Hurricane Impacts with GeoAI",
+    kind: "led",
+    image: "projects/story_hurricane_katrina",
+    imageAlt:
+      "Story map cover about hurricane damage mapped with geospatial AI",
+    start: "2026-01",
+    url: "https://arcg.is/1v8X9r2",
+    tools: ["ArcGIS Pro", "Python"],
+    summary:
+      "An analysis of the environmental damage caused by Hurricanes Melissa (2025), Maria (2017), and Katrina (2005) with geospatial AI. Won 2nd place in the 2025 Esri and ASPRS Annual GeoChallenge.",
+    blurb:
+      "Hurricane damage mapped with GeoAI. 2nd place, 2025 Esri and ASPRS GeoChallenge.",
+    tags: ["GIS", "AI/ML"],
+    skills: ["ArcGIS Suite", "Python"],
+  },
+  {
     slug: "satellite-pixels",
     name: "Photo to Satellite Pixel Mosaic",
     kind: "led",
@@ -164,6 +184,23 @@ export const projects = parseList(projectSchema, [
       "Turn any photo into a mosaic of satellite images, or paint its colors along wind patterns.",
     tags: ["Art", "GIS", "Software"],
     skills: ["TypeScript", "Svelte", "Git/GitHub"],
+  },
+  {
+    slug: "florida-pixels",
+    name: "Florida Pixels: Finding Look-Alike Landscapes",
+    kind: "led",
+    image: "projects/florida_pixels",
+    imageAlt:
+      "Satellite map of Florida beside a 3D cloud of the same pixels arranged by similarity",
+    start: "2027-01",
+    url: "https://via-zhang.github.io/florida-pixels/",
+    tools: ["Python", "TypeScript", "WebGL"],
+    summary:
+      "For three in four patches of Florida, the closest look-alike is in a different county. This interactive map splits the state into 600k+ satellite pixels, arranges them by similarity in 2D and 3D, and shows how far each one is from its best match.",
+    blurb:
+      "Explore 600k+ satellite pixels of Florida, and find each one's closest look-alike.",
+    tags: ["GIS", "AI/ML"],
+    skills: ["Python", "TypeScript"],
   },
   {
     slug: "olivemaps",
@@ -212,23 +249,6 @@ export const projects = parseList(projectSchema, [
     blurb: "Gulf Coast sea levels in 2D and 3D, from the last ice age to 2150.",
     tags: ["GIS", "Software"],
     skills: ["JavaScript", "React", "MapLibre GL", "Git/GitHub", "Cloudflare"],
-  },
-  {
-    slug: "hurricane-geoai",
-    name: "Mapping Hurricane Impacts with GeoAI",
-    kind: "led",
-    image: "projects/story_hurricane_katrina",
-    imageAlt:
-      "Story map cover about hurricane damage mapped with geospatial AI",
-    start: "2026-01",
-    url: "https://arcg.is/1v8X9r2",
-    tools: ["ArcGIS Pro", "Python"],
-    summary:
-      "An analysis of the environmental damage caused by Hurricanes Melissa (2025), Maria (2017), and Katrina (2005) with geospatial AI. Won 2nd place in the 2025 Esri and ASPRS Annual GeoChallenge.",
-    blurb:
-      "Hurricane damage mapped with GeoAI. 2nd place, 2025 Esri and ASPRS GeoChallenge.",
-    tags: ["GIS", "AI/ML"],
-    skills: ["ArcGIS Suite", "Python"],
   },
   {
     slug: "emerge-lessons",
@@ -456,23 +476,6 @@ export const projects = parseList(projectSchema, [
       "Gravity inversions in Python to map the seafloor beneath Antarctic ice shelves.",
     tags: ["GIS"],
     skills: ["Python", "Git/GitHub"],
-  },
-  {
-    slug: "environmental-hazards-dashboard",
-    name: "Environmental Hazards Risk Dashboard",
-    kind: "led",
-    image: "projects/dashboard_enviro_hazards",
-    imageAlt:
-      "Dashboard of expected annual loss from natural hazards across the U.S.",
-    start: "2023-12",
-    url: "https://www.arcgis.com/apps/dashboards/ec0dd16d4ea9421a87bef3cd2a9b448a",
-    tools: ["ArcGIS Online"],
-    summary:
-      "This dashboard explores the Expected Annual Loss across the US from various natural hazards, with data from the FEMA National Risk Index by State (zoomed out) and Census Tract (zoomed in).",
-    blurb:
-      "Expected annual loss from natural hazards across the U.S., by state and tract.",
-    tags: ["GIS"],
-    skills: ["ArcGIS Suite"],
   },
 
   // Contributed projects
